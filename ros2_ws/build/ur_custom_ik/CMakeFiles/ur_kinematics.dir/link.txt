@@ -1,0 +1,2 @@
+/usr/bin/ar qc libur_kinematics.a CMakeFiles/ur_kinematics.dir/src/Kinematics.cpp.o
+/usr/bin/ranlib libur_kinematics.a

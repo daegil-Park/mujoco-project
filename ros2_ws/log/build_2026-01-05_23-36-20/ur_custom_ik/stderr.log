@@ -1,0 +1,85 @@
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kvoid Kinematic_func::iForwardK_T(Eigen::VectorXd&, Eigen::Matrix4d&, double)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:57:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kd6a[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   57 |         double [01;35m[Kd6a[m[K = d6 + endlength;
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kint Kinematic_func::InverseK(CArm*)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:477:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT30[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  477 |         double [01;35m[KT30[m[K =  qA->Td(3,0);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:482:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT31[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  482 |         double [01;35m[KT31[m[K =  qA->Td(3,1);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:487:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT32[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  487 |         double [01;35m[KT32[m[K =  qA->Td(3,2);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:492:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT33[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  492 |         double [01;35m[KT33[m[K =  qA->Td(3,3);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kint Kinematic_func::InverseK_min(CArm*)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:644:9:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around assignment used as truth value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+  644 |   if([01;35m[Kret=InverseK(A)[m[K){
+      |      [01;35m[K~~~^~~~~~~~~~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kint Kinematic_func::Ycontact_InverseK(CArm*)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:692:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT30[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  692 |         double [01;35m[KT30[m[K =  qA->Td(3,0);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:697:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT31[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  697 |         double [01;35m[KT31[m[K =  qA->Td(3,1);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:702:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT32[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  702 |         double [01;35m[KT32[m[K =  qA->Td(3,2);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:707:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KT33[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  707 |         double [01;35m[KT33[m[K =  qA->Td(3,3);
+      |                [01;35m[K^~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kint Kinematic_func::Ycontact_InverseK_min(CArm*)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:856:9:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around assignment used as truth value [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+  856 |   if([01;35m[Kret=Ycontact_InverseK(A)[m[K){
+      |      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:[m[K In member function ‘[01m[Kint Kinematic_func::sgn(double)[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:465:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  465 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:21:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+   98 |   rclcpp::Publisher<[01;31m[Ksensor_msgs[m[K::msg::JointState>::SharedPtr pub_;
+      |                     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:49:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState[01;31m[K>[m[K::SharedPtr pub_;
+      |                                                 [01;31m[K^[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState>::[01;31m[KSharedPtr[m[K pub_;
+      |                                                    [01;31m[K^~~~~~~~~[m[K
+      |                                                             [32m[K;[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ does not name a type
+   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState>::SharedPtr [01;31m[Kpub_[m[K;
+      |                                                              [01;31m[K^~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:223:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  223 | }
+      |  [01;31m[K^[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:22:47:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   22 | class InteractiveIKNode : public rclcpp::Node [01;36m[K{[m[K
+      |                                               [01;36m[K^[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:[m[K In constructor ‘[01m[KInteractiveIKNode::InteractiveIKNode()[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:44:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kp_[m[K’?
+   44 |     [01;31m[Kpub_[m[K = this->create_publisher<trajectory_msgs::msg::JointTrajectory>(
+      |     [01;31m[K^~~~[m[K
+      |     [32m[Kp_[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:47:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_state_[m[K’ was not declared in this scope
+   47 |     [01;31m[Kjoint_state_[m[K.name = {
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:[m[K In member function ‘[01m[Kbool InteractiveIKNode::compute_once_and_prepare()[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:150:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint_state_[m[K’ was not declared in this scope
+  150 |     [01;31m[Kjoint_state_[m[K.position[0] = arm_.qd(0);
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:[m[K In member function ‘[01m[Kvoid InteractiveIKNode::publish_cmd()[m[K’:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:198:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kp_[m[K’?
+  198 |   [01;31m[Kpub_[m[K->publish(joint_msg_);
+      |   [01;31m[K^~~~[m[K
+      |   [32m[Kp_[m[K
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:[m[K At global scope:
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:223:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+  223 | }
+      |  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/interactive_ik_node.dir/build.make:76: CMakeFiles/interactive_ik_node.dir/src/interactive_ik_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/interactive_ik_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

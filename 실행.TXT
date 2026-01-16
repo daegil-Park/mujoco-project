@@ -1,0 +1,8 @@
+cd ~/mujoco-project
+python3 ros2_mujoco_bridge.py
+
+
+
+
+cd ~/mujoco-project
+python3 send_joints.py

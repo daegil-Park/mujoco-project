@@ -1,0 +1,204 @@
+[0.015s] Invoking command in '/home/jun/ros2_ws/build/ur_robot_driver': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_robot_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_robot_driver
+[0.074s] -- The C compiler identification is GNU 11.4.0
+[0.132s] -- The CXX compiler identification is GNU 11.4.0
+[0.140s] -- Detecting C compiler ABI info
+[0.214s] -- Detecting C compiler ABI info - done
+[0.220s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.220s] -- Detecting C compile features
+[0.221s] -- Detecting C compile features - done
+[0.223s] -- Detecting CXX compiler ABI info
+[0.311s] -- Detecting CXX compiler ABI info - done
+[0.317s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.317s] -- Detecting CXX compile features
+[0.318s] -- Detecting CXX compile features - done
+[0.318s] [0mur_robot_driver: You did not request a specific build type: selecting 'RelWithDebInfo'.[0m
+[0.321s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.463s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.521s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.560s] -- Found controller_manager: 2.52.2 (/opt/ros/humble/share/controller_manager/cmake)
+[0.609s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.615s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.624s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.636s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.652s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.848s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.851s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.877s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.963s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.966s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.981s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.983s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[0.992s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.004s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.013s] -- Looking for pthread.h
+[1.134s] -- Looking for pthread.h - found
+[1.134s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.257s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.258s] -- Found Threads: TRUE  
+[1.331s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[1.334s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.343s] -- Found tf2_geometry_msgs: 0.25.17 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.358s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.359s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.359s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.412s] -- Found ur_dashboard_msgs: 2.11.0 (/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/cmake)
+[1.427s] -- Found ur_msgs: 2.3.0 (/opt/ros/humble/share/ur_msgs/cmake)
+[1.612s] -- Found ur_controllers: 2.11.0 (/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake)
+[1.696s] -- Found ur_description: 2.9.0 (/home/jun/ros2_ws/install/ur_description/share/ur_description/cmake)
+[1.699s] -- Found launch_testing_ament_cmake: 1.0.13 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[1.700s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.721s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.726s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.726s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.726s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.726s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.746s] -- Found PythonExtra: .so  
+[1.748s] -- Configuring done
+[1.798s] -- Generating done
+[1.818s] -- Build files have been written to: /home/jun/ros2_ws/build/ur_robot_driver
+[1.832s] Invoked command in '/home/jun/ros2_ws/build/ur_robot_driver' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_robot_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_robot_driver
+[1.835s] Invoking command in '/home/jun/ros2_ws/build/ur_robot_driver': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_robot_driver -- -j16 -l16
+[1.943s] [ 22%] [32mBuilding CXX object CMakeFiles/controller_stopper_node.dir/src/controller_stopper_node.cpp.o[0m
+[1.943s] [ 22%] [32mBuilding CXX object CMakeFiles/robot_state_helper.dir/src/robot_state_helper.cpp.o[0m
+[1.943s] [ 22%] [32mBuilding CXX object CMakeFiles/robot_state_helper.dir/src/robot_state_helper_node.cpp.o[0m
+[1.944s] [ 22%] [32mBuilding CXX object CMakeFiles/ur_ros2_control_node.dir/src/ur_ros2_control_node.cpp.o[0m
+[1.944s] [ 22%] [32mBuilding CXX object CMakeFiles/ur_robot_driver_plugin.dir/src/dashboard_client_ros.cpp.o[0m
+[1.945s] [ 31%] [32mBuilding CXX object CMakeFiles/urscript_interface.dir/src/urscript_interface.cpp.o[0m
+[1.945s] [ 27%] [32mBuilding CXX object CMakeFiles/robot_state_helper.dir/src/urcl_log_handler.cpp.o[0m
+[1.945s] [ 54%] [32mBuilding CXX object CMakeFiles/trajectory_until_node.dir/src/trajectory_until_node.cpp.o[0m
+[1.945s] [ 54%] [32mBuilding CXX object CMakeFiles/ur_robot_driver_plugin.dir/src/urcl_log_handler.cpp.o[0m
+[1.946s] [ 54%] [32mBuilding CXX object CMakeFiles/controller_stopper_node.dir/src/controller_stopper.cpp.o[0m
+[1.947s] [ 54%] [32mBuilding CXX object CMakeFiles/ur_robot_driver_plugin.dir/src/hardware_interface.cpp.o[0m
+[1.949s] [ 54%] [32mBuilding CXX object CMakeFiles/ur_robot_driver_plugin.dir/src/robot_state_helper.cpp.o[0m
+[1.949s] [ 63%] [32mBuilding CXX object CMakeFiles/dashboard_client.dir/src/dashboard_client_ros.cpp.o[0m
+[1.950s] [ 63%] [32mBuilding CXX object CMakeFiles/dashboard_client.dir/src/dashboard_client_node.cpp.o[0m
+[1.951s] [ 68%] [32mBuilding CXX object CMakeFiles/dashboard_client.dir/src/urcl_log_handler.cpp.o[0m
+[1.977s] [ 68%] Built target ament_cmake_python_symlink_ur_robot_driver
+[2.802s] running egg_info
+[2.804s] creating ur_robot_driver.egg-info
+[2.805s] writing ur_robot_driver.egg-info/PKG-INFO
+[2.805s] writing dependency_links to ur_robot_driver.egg-info/dependency_links.txt
+[2.808s] writing top-level names to ur_robot_driver.egg-info/top_level.txt
+[2.816s] writing manifest file 'ur_robot_driver.egg-info/SOURCES.txt'
+[2.828s] reading manifest file 'ur_robot_driver.egg-info/SOURCES.txt'
+[2.830s] writing manifest file 'ur_robot_driver.egg-info/SOURCES.txt'
+[2.966s] [ 68%] Built target ament_cmake_python_build_ur_robot_driver_egg
+[13.474s] [ 72%] [32m[1mLinking CXX executable ur_ros2_control_node[0m
+[13.836s] [ 72%] Built target ur_ros2_control_node
+[20.698s] [ 77%] [32m[1mLinking CXX executable trajectory_until_node[0m
+[21.018s] [ 77%] Built target trajectory_until_node
+[23.952s] [ 81%] [32m[1mLinking CXX executable urscript_interface[0m
+[24.344s] [ 81%] Built target urscript_interface
+[27.793s] [ 86%] [32m[1mLinking CXX executable controller_stopper_node[0m
+[28.182s] [ 86%] Built target controller_stopper_node
+[29.385s] [ 90%] [32m[1mLinking CXX executable dashboard_client[0m
+[29.836s] [ 90%] Built target dashboard_client
+[36.228s] [ 95%] [32m[1mLinking CXX shared library libur_robot_driver_plugin.so[0m
+[37.025s] [ 95%] Built target ur_robot_driver_plugin
+[37.251s] [100%] [32m[1mLinking CXX executable robot_state_helper[0m
+[37.753s] [100%] Built target robot_state_helper
+[37.768s] Invoked command in '/home/jun/ros2_ws/build/ur_robot_driver' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_robot_driver -- -j16 -l16
+[37.771s] Invoking command in '/home/jun/ros2_ws/build/ur_robot_driver': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_robot_driver
+[37.778s] -- Install configuration: "RelWithDebInfo"
+[37.778s] -- Execute custom install script
+[37.778s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver//hardware_interface_plugin.xml
+[37.790s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/controller_stopper_node
+[37.799s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/dashboard_client
+[37.810s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/robot_state_helper
+[37.820s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/trajectory_until_node
+[37.831s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/ur_ros2_control_node
+[37.841s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/urscript_interface
+[37.852s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/libur_robot_driver_plugin.so
+[37.863s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/controller_stopper.hpp
+[37.873s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/dashboard_client_ros.hpp
+[37.883s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/hardware_interface.hpp
+[37.893s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/robot_state_helper.hpp
+[37.903s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/trajectory_until_node.hpp
+[37.913s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/urcl_log_handler.hpp
+[37.923s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/library_path.sh
+[37.933s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/library_path.dsv
+[37.945s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/controller_stopper.hpp
+[37.945s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/dashboard_client_ros.hpp
+[37.945s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/hardware_interface.hpp
+[37.945s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/robot_state_helper.hpp
+[37.946s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/trajectory_until_node.hpp
+[37.946s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/include/ur_robot_driver/urcl_log_handler.hpp
+[37.946s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/pythonpath.sh
+[37.955s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/pythonpath.dsv
+[37.967s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver-2.11.0-py3.10.egg-info/PKG-INFO
+[37.977s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver-2.11.0-py3.10.egg-info/SOURCES.txt
+[37.988s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver-2.11.0-py3.10.egg-info/dependency_links.txt
+[37.998s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver-2.11.0-py3.10.egg-info/top_level.txt
+[38.009s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver/__init__.py
+[38.020s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/tool_communication.py
+[38.031s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/example_move.py
+[38.041s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/start_ursim.sh
+[38.051s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/examples.py
+[38.062s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/force_mode.py
+[38.072s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/move_until_example.py
+[38.082s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/bin/wait_dashboard_server.sh
+[38.093s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_robot_driver/lib/ur_robot_driver/start_ursim.sh
+[38.094s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/test_goal_publishers_config.yaml
+[38.104s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/test_velocity_goal_publishers_config.yaml
+[38.115s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur10_update_rate.yaml
+[38.124s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur10e_update_rate.yaml
+[38.135s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur12e_update_rate.yaml
+[38.146s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur15_update_rate.yaml
+[38.156s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur16e_update_rate.yaml
+[38.166s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur18_update_rate.yaml
+[38.176s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur20_update_rate.yaml
+[38.187s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur30_update_rate.yaml
+[38.198s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur3_update_rate.yaml
+[38.208s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur3e_update_rate.yaml
+[38.218s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur5_update_rate.yaml
+[38.229s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur5e_update_rate.yaml
+[38.240s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur7e_update_rate.yaml
+[38.252s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur8long_update_rate.yaml
+[38.262s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/config/ur_controllers.yaml
+[38.274s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/test_forward_velocity_controller.launch.py
+[38.284s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/test_joint_trajectory_controller.launch.py
+[38.294s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/test_scaled_joint_trajectory_controller.launch.py
+[38.305s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur10.launch.py
+[38.316s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur10e.launch.py
+[38.327s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur12e.launch.py
+[38.337s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur15.launch.py
+[38.347s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur16e.launch.py
+[38.357s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur18.launch.py
+[38.367s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur20.launch.py
+[38.377s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur3.launch.py
+[38.387s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur30.launch.py
+[38.398s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur3e.launch.py
+[38.407s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur5.launch.py
+[38.418s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur5e.launch.py
+[38.429s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur7e.launch.py
+[38.439s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur8long.launch.py
+[38.450s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur_control.launch.py
+[38.460s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/launch/ur_dashboard_client.launch.py
+[38.471s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ament_index/resource_index/package_run_dependencies/ur_robot_driver
+[38.482s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ament_index/resource_index/parent_prefix_path/ur_robot_driver
+[38.493s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/ament_prefix_path.sh
+[38.504s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/ament_prefix_path.dsv
+[38.515s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/path.sh
+[38.525s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/environment/path.dsv
+[38.536s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/local_setup.bash
+[38.547s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/local_setup.sh
+[38.558s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/local_setup.zsh
+[38.569s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/local_setup.dsv
+[38.580s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.dsv
+[38.592s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ament_index/resource_index/packages/ur_robot_driver
+[38.604s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ur_robot_driver
+[38.614s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[38.626s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[38.636s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[38.647s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake/ur_robot_driverConfig.cmake
+[38.658s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake/ur_robot_driverConfig-version.cmake
+[38.669s] -- Symlinking: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.xml
+[38.680s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources
+[38.680s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources/externalcontrol-1.0.5.urcap
+[38.680s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources/ros_control.urscript
+[38.681s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources/rtde_input_recipe.txt
+[38.681s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources/rs485-1.0.urcap
+[38.682s] -- Installing: /home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/resources/rtde_output_recipe.txt
+[38.710s] Listing '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver'...
+[38.711s] Compiling '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages/ur_robot_driver/__init__.py'...
+[38.721s] Invoked command in '/home/jun/ros2_ws/build/ur_robot_driver' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_robot_driver

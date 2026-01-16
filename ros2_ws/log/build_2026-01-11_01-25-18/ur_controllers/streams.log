@@ -1,0 +1,115 @@
+[0.015s] Invoking command in '/home/jun/ros2_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_controllers -- -j16 -l16
+[0.135s] [ 23%] Built target force_mode_controller_parameters
+[0.135s] [ 23%] Built target scaled_joint_trajectory_controller_parameters
+[0.135s] [ 23%] Built target tool_contact_controller_parameters
+[0.135s] [ 23%] Built target gpio_controller_parameters
+[0.137s] [ 47%] Built target passthrough_trajectory_controller_parameters
+[0.137s] [ 47%] Built target speed_scaling_state_broadcaster_parameters
+[0.137s] [ 47%] Built target ur_configuration_controller_parameters
+[0.137s] [ 47%] Built target freedrive_mode_controller_parameters
+[0.144s] [ 58%] Built target gmock_main
+[0.144s] [ 61%] Built target gmock
+[0.213s] [ 88%] Built target ur_controllers
+[0.259s] [ 94%] Built target test_load_force_mode_controller
+[0.261s] [100%] Built target test_load_freedrive_mode_controller
+[0.279s] Invoked command in '/home/jun/ros2_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_controllers -- -j16 -l16
+[0.282s] Invoking command in '/home/jun/ros2_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_controllers
+[0.293s] -- Install configuration: ""
+[0.293s] -- Execute custom install script
+[0.295s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.295s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.295s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.295s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.296s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.296s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.296s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.297s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.298s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.299s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.300s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.301s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller_parameters.hpp
+[0.302s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller_parameters.hpp
+[0.303s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers//controller_plugins.xml
+[0.304s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/lib/libur_controllers.so
+[0.305s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/force_mode_controller.hpp
+[0.305s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/freedrive_mode_controller.hpp
+[0.305s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/gpio_controller.hpp
+[0.306s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/passthrough_trajectory_controller.hpp
+[0.306s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/scaled_joint_trajectory_controller.hpp
+[0.306s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/speed_scaling_state_broadcaster.hpp
+[0.307s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/tool_contact_controller.hpp
+[0.307s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/include/ur_controllers/ur_configuration_controller.hpp
+[0.307s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/controller_plugins.xml
+[0.307s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/library_path.sh
+[0.307s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/library_path.dsv
+[0.308s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ament_index/resource_index/package_run_dependencies/ur_controllers
+[0.308s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ament_index/resource_index/parent_prefix_path/ur_controllers
+[0.308s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.sh
+[0.309s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/ament_prefix_path.dsv
+[0.309s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/path.sh
+[0.309s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/environment/path.dsv
+[0.309s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/local_setup.bash
+[0.310s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/local_setup.sh
+[0.310s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/local_setup.zsh
+[0.310s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/local_setup.dsv
+[0.310s] -- Symlinking: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.dsv
+[0.323s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ament_index/resource_index/packages/ur_controllers
+[0.323s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ur_controllers
+[0.324s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.324s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.324s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake/ament_cmake_export_libraries-extras.cmake
+[0.325s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig.cmake
+[0.325s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/cmake/ur_controllersConfig-version.cmake
+[0.325s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.xml
+[0.330s] Invoked command in '/home/jun/ros2_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_controllers

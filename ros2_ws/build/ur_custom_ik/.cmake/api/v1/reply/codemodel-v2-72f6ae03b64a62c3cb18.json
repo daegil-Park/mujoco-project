@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0a8f24bf4a09473ebdbf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ur_custom_ik",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "interactive_ik_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interactive_ik_node-c0d3c1a707a6048aaf5a.json",
+					"name" : "interactive_ik_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "txt_ik_executor::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-txt_ik_executor-120676412c6f96d8fc34.json",
+					"name" : "txt_ik_executor",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-83f56561413224ff095f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_custom_ik_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_custom_ik_uninstall-976ea7e61d2ebe656b1a.json",
+					"name" : "ur_custom_ik_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_kinematics::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_kinematics-f7bd0e943074f3134b14.json",
+					"name" : "ur_kinematics",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jun/ros2_ws/build/ur_custom_ik",
+		"source" : "/home/jun/ros2_ws/src/ur_custom_ik"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

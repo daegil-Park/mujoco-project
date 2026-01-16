@@ -1,0 +1,90 @@
+[0.018s] Invoking command in '/home/jun/ros2_ws/build/ur_calibration': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_calibration -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_calibration
+[0.080s] -- The C compiler identification is GNU 11.4.0
+[0.140s] -- The CXX compiler identification is GNU 11.4.0
+[0.149s] -- Detecting C compiler ABI info
+[0.227s] -- Detecting C compiler ABI info - done
+[0.233s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.233s] -- Detecting C compile features
+[0.233s] -- Detecting C compile features - done
+[0.236s] -- Detecting CXX compiler ABI info
+[0.323s] -- Detecting CXX compiler ABI info - done
+[0.329s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.329s] -- Detecting CXX compile features
+[0.329s] -- Detecting CXX compile features - done
+[0.330s] [0mur_calibration: You did not request a specific build type: selecting 'RelWithDebInfo'.[0m
+[0.332s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.473s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.531s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.566s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.610s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.615s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.626s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.638s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.654s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.700s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.704s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.837s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.865s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.910s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.920s] -- Looking for pthread.h
+[1.003s] -- Looking for pthread.h - found
+[1.004s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.083s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.084s] -- Found Threads: TRUE  
+[1.129s] -- Found ur_robot_driver: 2.11.0 (/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/cmake)
+[1.340s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.341s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.341s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.448s] -- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)
+[1.479s] -- Found ament_cmake_gmock: 1.3.12 (/opt/ros/humble/share/ament_cmake_gmock/cmake)
+[1.482s] -- Found gmock sources under '/opt/ros/humble/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[1.488s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[1.488s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.551s] -- Configuring done
+[1.652s] -- Generating done
+[1.662s] -- Build files have been written to: /home/jun/ros2_ws/build/ur_calibration
+[1.680s] Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_calibration -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_calibration
+[1.682s] Invoking command in '/home/jun/ros2_ws/build/ur_calibration': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[1.739s] [ 33%] [32mBuilding CXX object CMakeFiles/calibration.dir/src/calibration_consumer.cpp.o[0m
+[1.740s] [ 33%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[1.740s] [ 33%] [32mBuilding CXX object CMakeFiles/calibration.dir/src/calibration.cpp.o[0m
+[1.740s] [ 33%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/humble/src/gtest_vendor/src/gtest-all.cc.o[0m
+[1.741s] [ 41%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[3.103s] [ 50%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[3.150s] [ 50%] Built target gmock_main
+[9.968s] [ 58%] [32m[1mLinking CXX static library libcalibration.a[0m
+[10.087s] [ 58%] Built target calibration
+[10.114s] [ 66%] [32mBuilding CXX object CMakeFiles/calibration_correction.dir/src/calibration_correction.cpp.o[0m
+[10.149s] [ 75%] [32m[1mLinking CXX static library libgmock.a[0m
+[10.273s] [ 75%] Built target gmock
+[10.302s] [ 83%] [32mBuilding CXX object CMakeFiles/calibration_test.dir/test/calibration_test.cpp.o[0m
+[15.942s] [ 91%] [32m[1mLinking CXX executable calibration_correction[0m
+[16.352s] [ 91%] Built target calibration_correction
+[17.748s] [100%] [32m[1mLinking CXX executable calibration_test[0m
+[18.124s] [100%] Built target calibration_test
+[18.139s] Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[18.141s] Invoking command in '/home/jun/ros2_ws/build/ur_calibration': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration
+[18.149s] -- Install configuration: "RelWithDebInfo"
+[18.149s] -- Execute custom install script
+[18.150s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/lib/ur_calibration/calibration_correction
+[18.161s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/include/ur_calibration/calibration.hpp
+[18.173s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/include/ur_calibration/calibration_consumer.hpp
+[18.184s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/launch/calibration_correction.launch.py
+[18.195s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/package_run_dependencies/ur_calibration
+[18.205s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/parent_prefix_path/ur_calibration
+[18.215s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/ament_prefix_path.sh
+[18.225s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/ament_prefix_path.dsv
+[18.235s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/path.sh
+[18.245s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/path.dsv
+[18.256s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.bash
+[18.266s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.sh
+[18.277s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.zsh
+[18.287s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.dsv
+[18.296s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.dsv
+[18.307s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/packages/ur_calibration
+[18.317s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.327s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.337s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ur_calibrationConfig.cmake
+[18.347s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ur_calibrationConfig-version.cmake
+[18.358s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.xml
+[18.372s] Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': AMENT_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/unv/25winter_urp/workspace/install/my_robot_arm:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:${LD_LIBRARY_PATH} PATH=/home/jun/ros2_ws/install/ur_robot_driver/bin:${PATH} PYTHONPATH=/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration

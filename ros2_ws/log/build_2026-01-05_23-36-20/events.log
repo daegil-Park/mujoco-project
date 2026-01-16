@@ -1,0 +1,179 @@
+[0.000000] (-) TimerEvent: {}
+[0.000268] (-) JobUnselected: {'identifier': 'ur'}
+[0.000339] (-) JobUnselected: {'identifier': 'ur_bringup'}
+[0.000385] (-) JobUnselected: {'identifier': 'ur_calibration'}
+[0.000421] (-) JobUnselected: {'identifier': 'ur_controllers'}
+[0.000457] (-) JobUnselected: {'identifier': 'ur_dashboard_msgs'}
+[0.000491] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000524] (-) JobUnselected: {'identifier': 'ur_moveit_config'}
+[0.000557] (-) JobUnselected: {'identifier': 'ur_robot_driver'}
+[0.000589] (-) JobUnselected: {'identifier': 'ur_simulation_gazebo'}
+[0.000627] (ur_custom_ik) JobQueued: {'identifier': 'ur_custom_ik', 'dependencies': OrderedDict()}
+[0.000670] (ur_custom_ik) JobStarted: {'identifier': 'ur_custom_ik'}
+[0.008981] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'cmake'}
+[0.009436] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'build'}
+[0.010029] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jun/ros2_ws/build/ur_custom_ik', '--', '-j16', '-l16'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('OLDPWD', '/home/jun/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1086'), ('SYSTEMD_EXEC_PID', '1476'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '24887'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:5794'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1244,unix/jun-ZenBook:/tmp/.ICE-unix/1244'), ('INVOCATION_ID', '573f6de92c304e8e84351838a50bc60a'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.I98PI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:e235b456-bd98-4a57-9c2a-51ca7f96a3a9'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble')]), 'shell': False}
+[0.038210] (ur_custom_ik) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099232] (-) TimerEvent: {}
+[0.144420] (ur_custom_ik) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.150078] (ur_custom_ik) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.173685] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.175708] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.180360] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.188275] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.198355] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.199368] (-) TimerEvent: {}
+[0.224181] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.225341] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299538] (-) TimerEvent: {}
+[0.327760] (ur_custom_ik) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.366794] (ur_custom_ik) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.389679] (ur_custom_ik) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[0.399670] (-) TimerEvent: {}
+[0.465272] (ur_custom_ik) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.476139] (ur_custom_ik) StdoutLine: {'line': b'-- Generating done\n'}
+[0.480084] (ur_custom_ik) StdoutLine: {'line': b'-- Build files have been written to: /home/jun/ros2_ws/build/ur_custom_ik\n'}
+[0.499820] (-) TimerEvent: {}
+[0.517465] (ur_custom_ik) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/ur_kinematics.dir/src/Kinematics.cpp.o\x1b[0m\n'}
+[0.599974] (-) TimerEvent: {}
+[0.700370] (-) TimerEvent: {}
+[0.800749] (-) TimerEvent: {}
+[0.901185] (-) TimerEvent: {}
+[1.001651] (-) TimerEvent: {}
+[1.102092] (-) TimerEvent: {}
+[1.202559] (-) TimerEvent: {}
+[1.302997] (-) TimerEvent: {}
+[1.403436] (-) TimerEvent: {}
+[1.443442] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid Kinematic_func::iForwardK_T(Eigen::VectorXd&, Eigen::Matrix4d&, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.443858] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:57:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kd6a\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.444008] (ur_custom_ik) StderrLine: {'line': b'   57 |         double \x1b[01;35m\x1b[Kd6a\x1b[m\x1b[K = d6 + endlength;\n'}
+[1.444131] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.488122] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::InverseK(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.488278] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:477:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT30\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.488397] (ur_custom_ik) StderrLine: {'line': b'  477 |         double \x1b[01;35m\x1b[KT30\x1b[m\x1b[K =  qA->Td(3,0);\n'}
+[1.488448] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.488489] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:482:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT31\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.488530] (ur_custom_ik) StderrLine: {'line': b'  482 |         double \x1b[01;35m\x1b[KT31\x1b[m\x1b[K =  qA->Td(3,1);\n'}
+[1.488567] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.488604] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:487:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT32\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.488643] (ur_custom_ik) StderrLine: {'line': b'  487 |         double \x1b[01;35m\x1b[KT32\x1b[m\x1b[K =  qA->Td(3,2);\n'}
+[1.488696] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.488733] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:492:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT33\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.488771] (ur_custom_ik) StderrLine: {'line': b'  492 |         double \x1b[01;35m\x1b[KT33\x1b[m\x1b[K =  qA->Td(3,3);\n'}
+[1.488808] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.488869] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::InverseK_min(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.489006] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:644:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ksuggest parentheses around assignment used as truth value [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses\x07-Wparentheses\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.489128] (ur_custom_ik) StderrLine: {'line': b'  644 |   if(\x1b[01;35m\x1b[Kret=InverseK(A)\x1b[m\x1b[K){\n'}
+[1.489243] (ur_custom_ik) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.503547] (-) TimerEvent: {}
+[1.507070] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::Ycontact_InverseK(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.507459] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:692:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT30\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.507666] (ur_custom_ik) StderrLine: {'line': b'  692 |         double \x1b[01;35m\x1b[KT30\x1b[m\x1b[K =  qA->Td(3,0);\n'}
+[1.507800] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.507916] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:697:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT31\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.507958] (ur_custom_ik) StderrLine: {'line': b'  697 |         double \x1b[01;35m\x1b[KT31\x1b[m\x1b[K =  qA->Td(3,1);\n'}
+[1.507996] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.508033] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:702:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT32\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.508072] (ur_custom_ik) StderrLine: {'line': b'  702 |         double \x1b[01;35m\x1b[KT32\x1b[m\x1b[K =  qA->Td(3,2);\n'}
+[1.508110] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.508147] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:707:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT33\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.508196] (ur_custom_ik) StderrLine: {'line': b'  707 |         double \x1b[01;35m\x1b[KT33\x1b[m\x1b[K =  qA->Td(3,3);\n'}
+[1.508234] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.508270] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::Ycontact_InverseK_min(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.508315] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:856:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ksuggest parentheses around assignment used as truth value [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses\x07-Wparentheses\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.508361] (ur_custom_ik) StderrLine: {'line': b'  856 |   if(\x1b[01;35m\x1b[Kret=Ycontact_InverseK(A)\x1b[m\x1b[K){\n'}
+[1.508399] (ur_custom_ik) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.603712] (-) TimerEvent: {}
+[1.704146] (-) TimerEvent: {}
+[1.720233] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::sgn(double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.720522] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:465:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcontrol reaches end of non-void function [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.720669] (ur_custom_ik) StderrLine: {'line': b'  465 | \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[1.720793] (ur_custom_ik) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[1.804325] (-) TimerEvent: {}
+[1.904756] (-) TimerEvent: {}
+[2.005135] (-) TimerEvent: {}
+[2.049522] (ur_custom_ik) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libur_kinematics.a\x1b[0m\n'}
+[2.090411] (ur_custom_ik) StdoutLine: {'line': b'[ 50%] Built target ur_kinematics\n'}
+[2.105281] (-) TimerEvent: {}
+[2.114201] (ur_custom_ik) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/interactive_ik_node.dir/src/interactive_ik_node.cpp.o\x1b[0m\n'}
+[2.205467] (-) TimerEvent: {}
+[2.305780] (-) TimerEvent: {}
+[2.406144] (-) TimerEvent: {}
+[2.506494] (-) TimerEvent: {}
+[2.606874] (-) TimerEvent: {}
+[2.707251] (-) TimerEvent: {}
+[2.807646] (-) TimerEvent: {}
+[2.908032] (-) TimerEvent: {}
+[3.008418] (-) TimerEvent: {}
+[3.108800] (-) TimerEvent: {}
+[3.209188] (-) TimerEvent: {}
+[3.309594] (-) TimerEvent: {}
+[3.409977] (-) TimerEvent: {}
+[3.510385] (-) TimerEvent: {}
+[3.610775] (-) TimerEvent: {}
+[3.711159] (-) TimerEvent: {}
+[3.811589] (-) TimerEvent: {}
+[3.911998] (-) TimerEvent: {}
+[4.012404] (-) TimerEvent: {}
+[4.112785] (-) TimerEvent: {}
+[4.213172] (-) TimerEvent: {}
+[4.313570] (-) TimerEvent: {}
+[4.413944] (-) TimerEvent: {}
+[4.514352] (-) TimerEvent: {}
+[4.614735] (-) TimerEvent: {}
+[4.685028] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Ksensor_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.685261] (ur_custom_ik) StderrLine: {'line': b'   98 |   rclcpp::Publisher<\x1b[01;31m\x1b[Ksensor_msgs\x1b[m\x1b[K::msg::JointState>::SharedPtr pub_;\n'}
+[4.685510] (ur_custom_ik) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.685776] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:49:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[4.685913] (ur_custom_ik) StderrLine: {'line': b'   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState\x1b[01;31m\x1b[K>\x1b[m\x1b[K::SharedPtr pub_;\n'}
+[4.686075] (ur_custom_ik) StderrLine: {'line': b'      |                                                 \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.686194] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:52:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K;\x1b[m\x1b[K\xe2\x80\x99 at end of member declaration\n'}
+[4.686332] (ur_custom_ik) StderrLine: {'line': b'   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState>::\x1b[01;31m\x1b[KSharedPtr\x1b[m\x1b[K pub_;\n'}
+[4.686532] (ur_custom_ik) StderrLine: {'line': b'      |                                                    \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[4.686684] (ur_custom_ik) StderrLine: {'line': b'      |                                                             \x1b[32m\x1b[K;\x1b[m\x1b[K\n'}
+[4.687038] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:98:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[4.687152] (ur_custom_ik) StderrLine: {'line': b'   98 |   rclcpp::Publisher<sensor_msgs::msg::JointState>::SharedPtr \x1b[01;31m\x1b[Kpub_\x1b[m\x1b[K;\n'}
+[4.687213] (ur_custom_ik) StderrLine: {'line': b'      |                                                              \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.687279] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:223:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected \xe2\x80\x98\x1b[01m\x1b[K}\x1b[m\x1b[K\xe2\x80\x99 at end of input\n'}
+[4.687360] (ur_custom_ik) StderrLine: {'line': b'  223 | }\n'}
+[4.687418] (ur_custom_ik) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.687471] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:22:47:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kto match this \xe2\x80\x98\x1b[01m\x1b[K{\x1b[m\x1b[K\xe2\x80\x99\n'}
+[4.687516] (ur_custom_ik) StderrLine: {'line': b'   22 | class InteractiveIKNode : public rclcpp::Node \x1b[01;36m\x1b[K{\x1b[m\x1b[K\n'}
+[4.687560] (ur_custom_ik) StderrLine: {'line': b'      |                                               \x1b[01;36m\x1b[K^\x1b[m\x1b[K\n'}
+[4.696505] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KInteractiveIKNode::InteractiveIKNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.696663] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:44:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kp_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.696710] (ur_custom_ik) StderrLine: {'line': b'   44 |     \x1b[01;31m\x1b[Kpub_\x1b[m\x1b[K = this->create_publisher<trajectory_msgs::msg::JointTrajectory>(\n'}
+[4.696750] (ur_custom_ik) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.696790] (ur_custom_ik) StderrLine: {'line': b'      |     \x1b[32m\x1b[Kp_\x1b[m\x1b[K\n'}
+[4.707759] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:47:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kjoint_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.707975] (ur_custom_ik) StderrLine: {'line': b'   47 |     \x1b[01;31m\x1b[Kjoint_state_\x1b[m\x1b[K.name = {\n'}
+[4.708111] (ur_custom_ik) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.714846] (-) TimerEvent: {}
+[4.796835] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kbool InteractiveIKNode::compute_once_and_prepare()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.797169] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:150:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kjoint_state_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[4.797343] (ur_custom_ik) StderrLine: {'line': b'  150 |     \x1b[01;31m\x1b[Kjoint_state_\x1b[m\x1b[K.position[0] = arm_.qd(0);\n'}
+[4.797489] (ur_custom_ik) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[4.805098] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid InteractiveIKNode::publish_cmd()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.805328] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:198:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kp_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[4.805489] (ur_custom_ik) StderrLine: {'line': b'  198 |   \x1b[01;31m\x1b[Kpub_\x1b[m\x1b[K->publish(joint_msg_);\n'}
+[4.805612] (ur_custom_ik) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[4.805729] (ur_custom_ik) StderrLine: {'line': b'      |   \x1b[32m\x1b[Kp_\x1b[m\x1b[K\n'}
+[4.809868] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:\x1b[m\x1b[K At global scope:\n'}
+[4.810078] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/interactive_ik_node.cpp:223:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected unqualified-id at end of input\n'}
+[4.810219] (ur_custom_ik) StderrLine: {'line': b'  223 | }\n'}
+[4.810359] (ur_custom_ik) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[4.814968] (-) TimerEvent: {}
+[4.915355] (-) TimerEvent: {}
+[5.015789] (-) TimerEvent: {}
+[5.116223] (-) TimerEvent: {}
+[5.216679] (-) TimerEvent: {}
+[5.317114] (-) TimerEvent: {}
+[5.417582] (-) TimerEvent: {}
+[5.518018] (-) TimerEvent: {}
+[5.618452] (-) TimerEvent: {}
+[5.621750] (ur_custom_ik) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/interactive_ik_node.dir/build.make:76: CMakeFiles/interactive_ik_node.dir/src/interactive_ik_node.cpp.o] Error 1\n'}
+[5.622178] (ur_custom_ik) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/interactive_ik_node.dir/all] Error 2\n'}
+[5.622524] (ur_custom_ik) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.626055] (ur_custom_ik) CommandEnded: {'returncode': 2}
+[5.633775] (ur_custom_ik) JobEnded: {'identifier': 'ur_custom_ik', 'rc': 2}
+[5.644734] (-) EventReactorShutdown: {}

@@ -1,0 +1,79 @@
+[0.000000] (-) TimerEvent: {}
+[0.000211] (-) JobUnselected: {'identifier': 'ur'}
+[0.000263] (-) JobUnselected: {'identifier': 'ur_bringup'}
+[0.000308] (-) JobUnselected: {'identifier': 'ur_calibration'}
+[0.000819] (-) JobUnselected: {'identifier': 'ur_controllers'}
+[0.000843] (-) JobUnselected: {'identifier': 'ur_dashboard_msgs'}
+[0.000859] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000873] (-) JobUnselected: {'identifier': 'ur_moveit_config'}
+[0.000886] (-) JobUnselected: {'identifier': 'ur_robot_driver'}
+[0.000900] (-) JobUnselected: {'identifier': 'ur_simulation_gazebo'}
+[0.000917] (ur_custom_ik) JobQueued: {'identifier': 'ur_custom_ik', 'dependencies': OrderedDict()}
+[0.000935] (ur_custom_ik) JobStarted: {'identifier': 'ur_custom_ik'}
+[0.008988] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'cmake'}
+[0.009589] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '/home/jun/ros2_ws/src/ur_custom_ik', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_custom_ik'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/jun'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1028'), ('SYSTEMD_EXEC_PID', '1522'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/jun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6569'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:14735'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/miniconda3/condabin:/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1221,unix/jun-ZenBook:/tmp/.ICE-unix/1221'), ('INVOCATION_ID', '038bbffe078348ac855749be7360e583'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SSM9I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/jun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:55834032-6b1a-44ac-8a88-e44f9be1d0c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('_CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[0.086191] (ur_custom_ik) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099715] (-) TimerEvent: {}
+[0.146965] (ur_custom_ik) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.158915] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199860] (-) TimerEvent: {}
+[0.240301] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.246417] (ur_custom_ik) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.246918] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.247472] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.250741] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.300004] (-) TimerEvent: {}
+[0.337896] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.344579] (ur_custom_ik) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.344828] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.345244] (ur_custom_ik) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.350746] (ur_custom_ik) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.400172] (-) TimerEvent: {}
+[0.498835] (ur_custom_ik) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.500237] (-) TimerEvent: {}
+[0.565880] (ur_custom_ik) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.600370] (-) TimerEvent: {}
+[0.627723] (ur_custom_ik) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.697000] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.700533] (-) TimerEvent: {}
+[0.706245] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.720533] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.741157] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.765956] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.800707] (-) TimerEvent: {}
+[0.834980] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.840590] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900838] (-) TimerEvent: {}
+[0.980951] (ur_custom_ik) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.001009] (-) TimerEvent: {}
+[1.012541] (ur_custom_ik) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.058902] (ur_custom_ik) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.074550] (ur_custom_ik) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.101164] (-) TimerEvent: {}
+[1.158267] (ur_custom_ik) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.158909] (ur_custom_ik) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.201308] (-) TimerEvent: {}
+[1.240357] (ur_custom_ik) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.241262] (ur_custom_ik) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.301441] (-) TimerEvent: {}
+[1.309812] (ur_custom_ik) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.348740] (ur_custom_ik) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[1.401591] (-) TimerEvent: {}
+[1.437633] (ur_custom_ik) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.441720] (ur_custom_ik) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:40 (add_executable):\n'}
+[1.442243] (ur_custom_ik) StderrLine: {'line': b'  Cannot find source file:\n'}
+[1.442458] (ur_custom_ik) StderrLine: {'line': b'\n'}
+[1.442597] (ur_custom_ik) StderrLine: {'line': b'    src/txt_ik_executor.cpp\n'}
+[1.442712] (ur_custom_ik) StderrLine: {'line': b'\n'}
+[1.442826] (ur_custom_ik) StderrLine: {'line': b'  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm .h\n'}
+[1.442944] (ur_custom_ik) StderrLine: {'line': b'  .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90 .f95 .f03 .hip .ispc\n'}
+[1.443058] (ur_custom_ik) StderrLine: {'line': b'\n'}
+[1.443170] (ur_custom_ik) StderrLine: {'line': b'\x1b[0m\n'}
+[1.443295] (ur_custom_ik) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:40 (add_executable):\n'}
+[1.443434] (ur_custom_ik) StderrLine: {'line': b'  No SOURCES given to target: txt_ik_executor\n'}
+[1.443493] (ur_custom_ik) StderrLine: {'line': b'\n'}
+[1.443544] (ur_custom_ik) StderrLine: {'line': b'\x1b[0m\n'}
+[1.443581] (ur_custom_ik) StderrLine: {'line': b'\x1b[0mCMake Generate step failed.  Build files cannot be regenerated correctly.\x1b[0m\n'}
+[1.451140] (ur_custom_ik) CommandEnded: {'returncode': 1}
+[1.473060] (ur_custom_ik) JobEnded: {'identifier': 'ur_custom_ik', 'rc': 1}
+[1.483993] (-) EventReactorShutdown: {}

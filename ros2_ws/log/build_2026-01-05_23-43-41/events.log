@@ -1,0 +1,102 @@
+[0.000000] (-) TimerEvent: {}
+[0.000608] (-) JobUnselected: {'identifier': 'ur'}
+[0.000629] (-) JobUnselected: {'identifier': 'ur_bringup'}
+[0.000669] (-) JobUnselected: {'identifier': 'ur_calibration'}
+[0.000681] (-) JobUnselected: {'identifier': 'ur_controllers'}
+[0.000691] (-) JobUnselected: {'identifier': 'ur_dashboard_msgs'}
+[0.000702] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000712] (-) JobUnselected: {'identifier': 'ur_moveit_config'}
+[0.000723] (-) JobUnselected: {'identifier': 'ur_robot_driver'}
+[0.000736] (-) JobUnselected: {'identifier': 'ur_simulation_gazebo'}
+[0.000750] (ur_custom_ik) JobQueued: {'identifier': 'ur_custom_ik', 'dependencies': OrderedDict()}
+[0.000764] (ur_custom_ik) JobStarted: {'identifier': 'ur_custom_ik'}
+[0.010204] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'cmake'}
+[0.011081] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'build'}
+[0.011813] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jun/ros2_ws/build/ur_custom_ik', '--', '-j16', '-l16'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('OLDPWD', '/home/jun/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1086'), ('SYSTEMD_EXEC_PID', '1476'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '24887'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:5794'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1244,unix/jun-ZenBook:/tmp/.ICE-unix/1244'), ('INVOCATION_ID', '573f6de92c304e8e84351838a50bc60a'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.I98PI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:7f8fdd18-12a5-475a-af2c-99a4ec0dda51'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[0.073884] (ur_custom_ik) StdoutLine: {'line': b'[ 50%] Built target ur_kinematics\n'}
+[0.090650] (ur_custom_ik) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target interactive_ik_node\x1b[0m\n'}
+[0.099719] (-) TimerEvent: {}
+[0.110996] (ur_custom_ik) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/interactive_ik_node.dir/src/interactive_ik_node.cpp.o\x1b[0m\n'}
+[0.199838] (-) TimerEvent: {}
+[0.300126] (-) TimerEvent: {}
+[0.400459] (-) TimerEvent: {}
+[0.500925] (-) TimerEvent: {}
+[0.601350] (-) TimerEvent: {}
+[0.701624] (-) TimerEvent: {}
+[0.801961] (-) TimerEvent: {}
+[0.902409] (-) TimerEvent: {}
+[1.002877] (-) TimerEvent: {}
+[1.103324] (-) TimerEvent: {}
+[1.203769] (-) TimerEvent: {}
+[1.304213] (-) TimerEvent: {}
+[1.404673] (-) TimerEvent: {}
+[1.505116] (-) TimerEvent: {}
+[1.605557] (-) TimerEvent: {}
+[1.706038] (-) TimerEvent: {}
+[1.806483] (-) TimerEvent: {}
+[1.906948] (-) TimerEvent: {}
+[2.007389] (-) TimerEvent: {}
+[2.107854] (-) TimerEvent: {}
+[2.208296] (-) TimerEvent: {}
+[2.308735] (-) TimerEvent: {}
+[2.409175] (-) TimerEvent: {}
+[2.509614] (-) TimerEvent: {}
+[2.610076] (-) TimerEvent: {}
+[2.710518] (-) TimerEvent: {}
+[2.810983] (-) TimerEvent: {}
+[2.911423] (-) TimerEvent: {}
+[3.011889] (-) TimerEvent: {}
+[3.112329] (-) TimerEvent: {}
+[3.212768] (-) TimerEvent: {}
+[3.313238] (-) TimerEvent: {}
+[3.413717] (-) TimerEvent: {}
+[3.514161] (-) TimerEvent: {}
+[3.614605] (-) TimerEvent: {}
+[3.715030] (-) TimerEvent: {}
+[3.815359] (-) TimerEvent: {}
+[3.915800] (-) TimerEvent: {}
+[4.016244] (-) TimerEvent: {}
+[4.116697] (-) TimerEvent: {}
+[4.217137] (-) TimerEvent: {}
+[4.317577] (-) TimerEvent: {}
+[4.418052] (-) TimerEvent: {}
+[4.518491] (-) TimerEvent: {}
+[4.618953] (-) TimerEvent: {}
+[4.719348] (-) TimerEvent: {}
+[4.819834] (-) TimerEvent: {}
+[4.920278] (-) TimerEvent: {}
+[5.020743] (-) TimerEvent: {}
+[5.121193] (-) TimerEvent: {}
+[5.221705] (-) TimerEvent: {}
+[5.252447] (ur_custom_ik) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable interactive_ik_node\x1b[0m\n'}
+[5.321824] (-) TimerEvent: {}
+[5.422175] (-) TimerEvent: {}
+[5.498534] (ur_custom_ik) StdoutLine: {'line': b'[100%] Built target interactive_ik_node\n'}
+[5.511612] (ur_custom_ik) CommandEnded: {'returncode': 0}
+[5.512206] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'install'}
+[5.522651] (-) TimerEvent: {}
+[5.523645] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jun/ros2_ws/build/ur_custom_ik'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('OLDPWD', '/home/jun/ros2_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1086'), ('SYSTEMD_EXEC_PID', '1476'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '24887'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:5794'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1244,unix/jun-ZenBook:/tmp/.ICE-unix/1244'), ('INVOCATION_ID', '573f6de92c304e8e84351838a50bc60a'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.I98PI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:7f8fdd18-12a5-475a-af2c-99a4ec0dda51'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('QT_QPA_PLATFORM', 'xcb'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[5.530843] (ur_custom_ik) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.531304] (ur_custom_ik) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[5.531575] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/libur_kinematics.a\n'}
+[5.531820] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/interactive_ik_node\n'}
+[5.531944] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Arm_class.h\n'}
+[5.532056] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Kinematics.h\n'}
+[5.532217] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/package_run_dependencies/ur_custom_ik\n'}
+[5.532366] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/parent_prefix_path/ur_custom_ik\n'}
+[5.532497] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.sh\n'}
+[5.532626] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.dsv\n'}
+[5.532781] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.sh\n'}
+[5.532903] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.dsv\n'}
+[5.533047] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.bash\n'}
+[5.533174] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.sh\n'}
+[5.533307] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.zsh\n'}
+[5.533433] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.dsv\n'}
+[5.533524] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.dsv\n'}
+[5.543554] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/packages/ur_custom_ik\n'}
+[5.543910] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig.cmake\n'}
+[5.544164] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig-version.cmake\n'}
+[5.544366] (ur_custom_ik) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.xml\n'}
+[5.546534] (ur_custom_ik) CommandEnded: {'returncode': 0}
+[5.559503] (ur_custom_ik) JobEnded: {'identifier': 'ur_custom_ik', 'rc': 0}
+[5.560357] (-) EventReactorShutdown: {}

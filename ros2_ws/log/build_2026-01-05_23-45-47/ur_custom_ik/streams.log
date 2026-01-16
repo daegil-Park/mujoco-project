@@ -1,0 +1,28 @@
+[0.012s] Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16
+[0.071s] [ 50%] Built target ur_kinematics
+[0.086s] [35m[1mConsolidate compiler generated dependencies of target interactive_ik_node[0m
+[0.106s] [100%] Built target interactive_ik_node
+[0.120s] Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16
+[0.132s] Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_custom_ik
+[0.141s] -- Install configuration: ""
+[0.141s] -- Execute custom install script
+[0.141s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/libur_kinematics.a
+[0.141s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/interactive_ik_node
+[0.141s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Arm_class.h
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Kinematics.h
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/package_run_dependencies/ur_custom_ik
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/parent_prefix_path/ur_custom_ik
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.sh
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.dsv
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.sh
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.dsv
+[0.142s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.bash
+[0.143s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.sh
+[0.143s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.zsh
+[0.143s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.dsv
+[0.143s] -- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.dsv
+[0.154s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/packages/ur_custom_ik
+[0.154s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig.cmake
+[0.154s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig-version.cmake
+[0.154s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.xml
+[0.157s] Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_custom_ik

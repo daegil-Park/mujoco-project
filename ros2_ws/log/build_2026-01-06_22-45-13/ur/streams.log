@@ -1,0 +1,21 @@
+[0.023s] Invoking command in '/home/jun/ros2_ws/build/ur': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur -- -j16 -l16
+[0.072s] Invoked command in '/home/jun/ros2_ws/build/ur' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur -- -j16 -l16
+[0.075s] Invoking command in '/home/jun/ros2_ws/build/ur': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur
+[0.084s] -- Install configuration: ""
+[0.084s] -- Execute custom install script
+[0.084s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ament_index/resource_index/package_run_dependencies/ur
+[0.085s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ament_index/resource_index/parent_prefix_path/ur
+[0.085s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/environment/ament_prefix_path.sh
+[0.085s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/environment/ament_prefix_path.dsv
+[0.086s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/environment/path.sh
+[0.086s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/environment/path.dsv
+[0.086s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/local_setup.bash
+[0.087s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/local_setup.sh
+[0.087s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/local_setup.zsh
+[0.087s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/local_setup.dsv
+[0.087s] -- Symlinking: /home/jun/ros2_ws/install/ur/share/ur/package.dsv
+[0.098s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ament_index/resource_index/packages/ur
+[0.099s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/cmake/urConfig.cmake
+[0.099s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/cmake/urConfig-version.cmake
+[0.099s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur/share/ur/package.xml
+[0.103s] Invoked command in '/home/jun/ros2_ws/build/ur' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur

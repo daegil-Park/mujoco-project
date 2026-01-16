@@ -1,0 +1,53 @@
+[0.020s] Invoking command in '/home/jun/ros2_ws/build/ur_bringup': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_bringup -- -j16 -l16
+[0.090s] Invoked command in '/home/jun/ros2_ws/build/ur_bringup' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_bringup -- -j16 -l16
+[0.094s] Invoking command in '/home/jun/ros2_ws/build/ur_bringup': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_bringup
+[0.106s] -- Install configuration: ""
+[0.107s] -- Execute custom install script
+[0.107s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/test_goal_publishers_config.yaml
+[0.107s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/test_velocity_goal_publishers_config.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur10_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur10e_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur16e_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur18_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur3_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur3e_update_rate.yaml
+[0.108s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur5_update_rate.yaml
+[0.109s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur5e_update_rate.yaml
+[0.109s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur8long_update_rate.yaml
+[0.109s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/config/ur_controllers.yaml
+[0.109s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/test_forward_velocity_controller.launch.py
+[0.109s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/test_joint_trajectory_controller.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/test_scaled_joint_trajectory_controller.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur10.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur10e.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur12e.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur15.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur16e.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur18.launch.py
+[0.110s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur20.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur3.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur30.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur3e.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur5.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur5e.launch.py
+[0.111s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur7e.launch.py
+[0.112s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur8long.launch.py
+[0.112s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur_control.launch.py
+[0.112s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/launch/ur_dashboard_client.launch.py
+[0.112s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/lib/ur_bringup/start_ursim.sh
+[0.113s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ament_index/resource_index/package_run_dependencies/ur_bringup
+[0.113s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ament_index/resource_index/parent_prefix_path/ur_bringup
+[0.113s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/environment/ament_prefix_path.sh
+[0.113s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/environment/ament_prefix_path.dsv
+[0.114s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/environment/path.sh
+[0.114s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/environment/path.dsv
+[0.114s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/local_setup.bash
+[0.115s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/local_setup.sh
+[0.115s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/local_setup.zsh
+[0.115s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/local_setup.dsv
+[0.115s] -- Symlinking: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.dsv
+[0.130s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ament_index/resource_index/packages/ur_bringup
+[0.130s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/cmake/ur_bringupConfig.cmake
+[0.130s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/cmake/ur_bringupConfig-version.cmake
+[0.130s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.xml
+[0.147s] Invoked command in '/home/jun/ros2_ws/build/ur_bringup' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_bringup

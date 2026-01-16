@@ -1,0 +1,195 @@
+[0.000000] (-) TimerEvent: {}
+[0.000240] (-) JobUnselected: {'identifier': 'ur'}
+[0.000282] (-) JobUnselected: {'identifier': 'ur_bringup'}
+[0.000310] (-) JobUnselected: {'identifier': 'ur_calibration'}
+[0.000335] (-) JobUnselected: {'identifier': 'ur_controllers'}
+[0.000367] (-) JobUnselected: {'identifier': 'ur_dashboard_msgs'}
+[0.000442] (-) JobUnselected: {'identifier': 'ur_description'}
+[0.000468] (-) JobUnselected: {'identifier': 'ur_moveit_config'}
+[0.000492] (-) JobUnselected: {'identifier': 'ur_robot_driver'}
+[0.000516] (-) JobUnselected: {'identifier': 'ur_simulation_gazebo'}
+[0.000544] (ur_custom_ik) JobQueued: {'identifier': 'ur_custom_ik', 'dependencies': OrderedDict()}
+[0.000576] (ur_custom_ik) JobStarted: {'identifier': 'ur_custom_ik'}
+[0.010199] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'cmake'}
+[0.011153] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '/home/jun/ros2_ws/src/ur_custom_ik', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_custom_ik'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/jun'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1028'), ('SYSTEMD_EXEC_PID', '1522'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/jun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6569'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:14735'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/miniconda3/condabin:/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1221,unix/jun-ZenBook:/tmp/.ICE-unix/1221'), ('INVOCATION_ID', '038bbffe078348ac855749be7360e583'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SSM9I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/jun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:55834032-6b1a-44ac-8a88-e44f9be1d0c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('_CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[0.024519] (ur_custom_ik) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099171] (-) TimerEvent: {}
+[0.139840] (ur_custom_ik) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.145509] (ur_custom_ik) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.169253] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.171243] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.176121] (ur_custom_ik) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.183954] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.194220] (ur_custom_ik) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.199267] (-) TimerEvent: {}
+[0.219556] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.220739] (ur_custom_ik) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.299409] (-) TimerEvent: {}
+[0.327432] (ur_custom_ik) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.368237] (ur_custom_ik) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.391740] (ur_custom_ik) StdoutLine: {'line': b'-- Found trajectory_msgs: 4.9.0 (/opt/ros/humble/share/trajectory_msgs/cmake)\n'}
+[0.399523] (-) TimerEvent: {}
+[0.467123] (ur_custom_ik) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.481547] (ur_custom_ik) StdoutLine: {'line': b'-- Generating done\n'}
+[0.486881] (ur_custom_ik) StdoutLine: {'line': b'-- Build files have been written to: /home/jun/ros2_ws/build/ur_custom_ik\n'}
+[0.495969] (ur_custom_ik) CommandEnded: {'returncode': 0}
+[0.496710] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'build'}
+[0.497308] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jun/ros2_ws/build/ur_custom_ik', '--', '-j16', '-l16'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/jun'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1028'), ('SYSTEMD_EXEC_PID', '1522'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/jun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6569'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:14735'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/miniconda3/condabin:/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1221,unix/jun-ZenBook:/tmp/.ICE-unix/1221'), ('INVOCATION_ID', '038bbffe078348ac855749be7360e583'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SSM9I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/jun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:55834032-6b1a-44ac-8a88-e44f9be1d0c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('_CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[0.499634] (-) TimerEvent: {}
+[0.554977] (ur_custom_ik) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/ur_kinematics.dir/src/Kinematics.cpp.o\x1b[0m\n'}
+[0.599791] (-) TimerEvent: {}
+[0.700184] (-) TimerEvent: {}
+[0.800547] (-) TimerEvent: {}
+[0.900830] (-) TimerEvent: {}
+[1.001270] (-) TimerEvent: {}
+[1.101615] (-) TimerEvent: {}
+[1.201953] (-) TimerEvent: {}
+[1.302321] (-) TimerEvent: {}
+[1.402762] (-) TimerEvent: {}
+[1.503101] (-) TimerEvent: {}
+[1.558209] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid Kinematic_func::iForwardK_T(Eigen::VectorXd&, Eigen::Matrix4d&, double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.558602] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:57:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kd6a\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.558773] (ur_custom_ik) StderrLine: {'line': b'   57 |         double \x1b[01;35m\x1b[Kd6a\x1b[m\x1b[K = d6 + endlength;\n'}
+[1.558885] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.603237] (-) TimerEvent: {}
+[1.603569] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::InverseK(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.603764] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:477:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT30\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.603819] (ur_custom_ik) StderrLine: {'line': b'  477 |         double \x1b[01;35m\x1b[KT30\x1b[m\x1b[K =  qA->Td(3,0);\n'}
+[1.603861] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.603904] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:482:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT31\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.603946] (ur_custom_ik) StderrLine: {'line': b'  482 |         double \x1b[01;35m\x1b[KT31\x1b[m\x1b[K =  qA->Td(3,1);\n'}
+[1.603987] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.604026] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:487:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT32\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.604066] (ur_custom_ik) StderrLine: {'line': b'  487 |         double \x1b[01;35m\x1b[KT32\x1b[m\x1b[K =  qA->Td(3,2);\n'}
+[1.604105] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.604161] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:492:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT33\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.604202] (ur_custom_ik) StderrLine: {'line': b'  492 |         double \x1b[01;35m\x1b[KT33\x1b[m\x1b[K =  qA->Td(3,3);\n'}
+[1.604241] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.604279] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::InverseK_min(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.604320] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:644:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ksuggest parentheses around assignment used as truth value [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses\x07-Wparentheses\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.604366] (ur_custom_ik) StderrLine: {'line': b'  644 |   if(\x1b[01;35m\x1b[Kret=InverseK(A)\x1b[m\x1b[K){\n'}
+[1.604414] (ur_custom_ik) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.622306] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::Ycontact_InverseK(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.622590] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:692:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT30\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.622704] (ur_custom_ik) StderrLine: {'line': b'  692 |         double \x1b[01;35m\x1b[KT30\x1b[m\x1b[K =  qA->Td(3,0);\n'}
+[1.622798] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.622888] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:697:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT31\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.622956] (ur_custom_ik) StderrLine: {'line': b'  697 |         double \x1b[01;35m\x1b[KT31\x1b[m\x1b[K =  qA->Td(3,1);\n'}
+[1.622999] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.623040] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:702:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT32\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.623083] (ur_custom_ik) StderrLine: {'line': b'  702 |         double \x1b[01;35m\x1b[KT32\x1b[m\x1b[K =  qA->Td(3,2);\n'}
+[1.623245] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.623299] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:707:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[KT33\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.623372] (ur_custom_ik) StderrLine: {'line': b'  707 |         double \x1b[01;35m\x1b[KT33\x1b[m\x1b[K =  qA->Td(3,3);\n'}
+[1.623426] (ur_custom_ik) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.623465] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::Ycontact_InverseK_min(CArm*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.623506] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:856:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ksuggest parentheses around assignment used as truth value [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses\x07-Wparentheses\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.623547] (ur_custom_ik) StderrLine: {'line': b'  856 |   if(\x1b[01;35m\x1b[Kret=Ycontact_InverseK(A)\x1b[m\x1b[K){\n'}
+[1.623586] (ur_custom_ik) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K~~~^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.703419] (-) TimerEvent: {}
+[1.804014] (-) TimerEvent: {}
+[1.836954] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kint Kinematic_func::sgn(double)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.837272] (ur_custom_ik) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:465:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcontrol reaches end of non-void function [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.837476] (ur_custom_ik) StderrLine: {'line': b'  465 | \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[1.837570] (ur_custom_ik) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[1.904177] (-) TimerEvent: {}
+[2.004624] (-) TimerEvent: {}
+[2.105023] (-) TimerEvent: {}
+[2.176024] (ur_custom_ik) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX static library libur_kinematics.a\x1b[0m\n'}
+[2.205141] (-) TimerEvent: {}
+[2.221580] (ur_custom_ik) StdoutLine: {'line': b'[ 33%] Built target ur_kinematics\n'}
+[2.246665] (ur_custom_ik) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/txt_ik_executor.dir/src/txt_ik_executor.cpp.o\x1b[0m\n'}
+[2.247820] (ur_custom_ik) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/interactive_ik_node.dir/src/interactive_ik_node.cpp.o\x1b[0m\n'}
+[2.305282] (-) TimerEvent: {}
+[2.405695] (-) TimerEvent: {}
+[2.506050] (-) TimerEvent: {}
+[2.606451] (-) TimerEvent: {}
+[2.706813] (-) TimerEvent: {}
+[2.807208] (-) TimerEvent: {}
+[2.907619] (-) TimerEvent: {}
+[3.008061] (-) TimerEvent: {}
+[3.108476] (-) TimerEvent: {}
+[3.208865] (-) TimerEvent: {}
+[3.309255] (-) TimerEvent: {}
+[3.409653] (-) TimerEvent: {}
+[3.510037] (-) TimerEvent: {}
+[3.610414] (-) TimerEvent: {}
+[3.710758] (-) TimerEvent: {}
+[3.811154] (-) TimerEvent: {}
+[3.911590] (-) TimerEvent: {}
+[4.011976] (-) TimerEvent: {}
+[4.112384] (-) TimerEvent: {}
+[4.212779] (-) TimerEvent: {}
+[4.313171] (-) TimerEvent: {}
+[4.413990] (-) TimerEvent: {}
+[4.514407] (-) TimerEvent: {}
+[4.614817] (-) TimerEvent: {}
+[4.715231] (-) TimerEvent: {}
+[4.815842] (-) TimerEvent: {}
+[4.917085] (-) TimerEvent: {}
+[5.017481] (-) TimerEvent: {}
+[5.117883] (-) TimerEvent: {}
+[5.218315] (-) TimerEvent: {}
+[5.318730] (-) TimerEvent: {}
+[5.419130] (-) TimerEvent: {}
+[5.519538] (-) TimerEvent: {}
+[5.619939] (-) TimerEvent: {}
+[5.720510] (-) TimerEvent: {}
+[5.820907] (-) TimerEvent: {}
+[5.921831] (-) TimerEvent: {}
+[6.022152] (-) TimerEvent: {}
+[6.122479] (-) TimerEvent: {}
+[6.222800] (-) TimerEvent: {}
+[6.323106] (-) TimerEvent: {}
+[6.423436] (-) TimerEvent: {}
+[6.523767] (-) TimerEvent: {}
+[6.624117] (-) TimerEvent: {}
+[6.724447] (-) TimerEvent: {}
+[6.824745] (-) TimerEvent: {}
+[6.925071] (-) TimerEvent: {}
+[7.025390] (-) TimerEvent: {}
+[7.125754] (-) TimerEvent: {}
+[7.226115] (-) TimerEvent: {}
+[7.326479] (-) TimerEvent: {}
+[7.426857] (-) TimerEvent: {}
+[7.527224] (-) TimerEvent: {}
+[7.627618] (-) TimerEvent: {}
+[7.637417] (ur_custom_ik) StdoutLine: {'line': b'[ 83%] \x1b[32m\x1b[1mLinking CXX executable txt_ik_executor\x1b[0m\n'}
+[7.727735] (-) TimerEvent: {}
+[7.828083] (-) TimerEvent: {}
+[7.891957] (ur_custom_ik) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable interactive_ik_node\x1b[0m\n'}
+[7.899109] (ur_custom_ik) StdoutLine: {'line': b'[100%] Built target txt_ik_executor\n'}
+[7.928226] (-) TimerEvent: {}
+[8.028650] (-) TimerEvent: {}
+[8.129111] (-) TimerEvent: {}
+[8.154885] (ur_custom_ik) StdoutLine: {'line': b'[100%] Built target interactive_ik_node\n'}
+[8.169072] (ur_custom_ik) CommandEnded: {'returncode': 0}
+[8.169779] (ur_custom_ik) JobProgress: {'identifier': 'ur_custom_ik', 'progress': 'install'}
+[8.180646] (ur_custom_ik) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jun/ros2_ws/build/ur_custom_ik'], 'cwd': '/home/jun/ros2_ws/build/ur_custom_ik', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'jun'), ('LC_TIME', 'ko_KR.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jun'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/jun'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ko_KR.UTF-8'), ('MANAGERPID', '1028'), ('SYSTEMD_EXEC_PID', '1522'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('_CONDA_ROOT', '/home/jun/miniconda3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6569'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/jun/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jun'), ('JOURNAL_STREAM', '8:14735'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jun'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/jun/miniconda3/condabin:/home/jun/ros2_ws/install/ur_robot_driver/bin:/opt/ros/humble/bin:/home/jun/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/jun-ZenBook:@/tmp/.ICE-unix/1221,unix/jun-ZenBook:/tmp/.ICE-unix/1221'), ('INVOCATION_ID', '038bbffe078348ac855749be7360e583'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ko_KR.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'ko_KR.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.SSM9I3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/jun/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ko_KR.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:55834032-6b1a-44ac-8a88-e44f9be1d0c6'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ko_KR.UTF-8'), ('_CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('LC_IDENTIFICATION', 'ko_KR.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/jun/ros2_ws/build/ur_custom_ik'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/jun/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/jun/ros2_ws/install/ur_robot_driver/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages:/home/jun/ros2_ws/install/ur_dashboard_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ko_KR.UTF-8'), ('LC_PAPER', 'ko_KR.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble')]), 'shell': False}
+[8.188942] (ur_custom_ik) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.189277] (ur_custom_ik) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[8.189600] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/libur_kinematics.a\n'}
+[8.200969] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/interactive_ik_node\n'}
+[8.210919] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/lib/ur_custom_ik/txt_ik_executor\n'}
+[8.222199] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Arm_class.h\n'}
+[8.229269] (-) TimerEvent: {}
+[8.232834] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/include/ur_custom_ik/Kinematics.h\n'}
+[8.243369] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/package_run_dependencies/ur_custom_ik\n'}
+[8.254159] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/parent_prefix_path/ur_custom_ik\n'}
+[8.265302] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.sh\n'}
+[8.276297] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/ament_prefix_path.dsv\n'}
+[8.287292] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.sh\n'}
+[8.297555] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/environment/path.dsv\n'}
+[8.307686] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.bash\n'}
+[8.317815] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.sh\n'}
+[8.328366] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.zsh\n'}
+[8.329367] (-) TimerEvent: {}
+[8.338808] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/local_setup.dsv\n'}
+[8.349756] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.dsv\n'}
+[8.360890] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ament_index/resource_index/packages/ur_custom_ik\n'}
+[8.371950] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig.cmake\n'}
+[8.382855] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/cmake/ur_custom_ikConfig-version.cmake\n'}
+[8.393073] (ur_custom_ik) StdoutLine: {'line': b'-- Symlinking: /home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.xml\n'}
+[8.407120] (ur_custom_ik) CommandEnded: {'returncode': 0}
+[8.420286] (ur_custom_ik) JobEnded: {'identifier': 'ur_custom_ik', 'rc': 0}
+[8.421644] (-) EventReactorShutdown: {}

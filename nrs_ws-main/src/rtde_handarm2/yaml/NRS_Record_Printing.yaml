@@ -1,0 +1,46 @@
+# This yaml file control the recordings & printings
+# 2025.06.22 How to Load this yaml file
+
+#****** Yoon_FT_aquisit.cpp files ******#
+
+# Path
+Data1_path: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/Data1.txt"
+
+# Switch
+Data1_switch: 0 # 1: Recording on, 0: Recording off
+
+
+#****** Yoon_UR10e_main.cpp files ******#
+
+# Path
+test_path_joint: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/experiment_data/test_path_joint.txt"
+test_path: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/experiment_data/test_path.txt"
+EXPdata1_path: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/experiment_data/Data1.txt"
+
+# Switch
+EXPdata1_switch: 1 # 1: Recording on, 0: Recording off
+
+
+#****** HbuttonCmd.cpp files ******#
+
+# Path - Hand_guiding
+Discre_P_recording: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/control_data/Discre_P_recording.txt"
+hand_g_recording: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/hand_g_recording.txt"
+
+# Switch - Hand_guiding
+
+
+#****** VR_Hbutton_cmd.cpp files ******#
+
+# Path - VR
+VRCali_UR10CB_EE: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/NRS_VR_data/NRS_CaliData/UR10CB_EE.txt"
+VRCali_UR10CB_VR: "/home/eunseop/nrs_ws/src/rtde_handarm2/data/NRS_VR_data/NRS_CaliData/UR10CB_VR.txt"
+
+# Switch - VR
+
+
+
+
+
+
+

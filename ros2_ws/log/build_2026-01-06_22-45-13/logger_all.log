@@ -1,0 +1,777 @@
+[0.196s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.196s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73ee9e552f80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73ee9e552560>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73ee9e552560>>, mixin_verb=('build',))
+[0.506s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.507s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.507s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.507s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.507s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.507s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.507s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jun/ros2_ws'
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.507s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ignore', 'ignore_ament_install']
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ignore_ament_install'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_pkg']
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_pkg'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['colcon_meta']
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'colcon_meta'
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extensions ['ros']
+[0.519s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Description) by extension 'ros'
+[0.523s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Description' with type 'ros.ament_cmake' and name 'ur_description'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['ignore', 'ignore_ament_install']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'ignore'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'ignore_ament_install'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['colcon_pkg']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'colcon_pkg'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['colcon_meta']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'colcon_meta'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['ros']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'ros'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['cmake', 'python']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'cmake'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'python'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extensions ['python_setup_py']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver) by extension 'python_setup_py'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extensions ['ignore', 'ignore_ament_install']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extension 'ignore'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extension 'ignore_ament_install'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extensions ['colcon_pkg']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extension 'colcon_pkg'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extensions ['colcon_meta']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extension 'colcon_meta'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extensions ['ros']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur) by extension 'ros'
+[0.526s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur' with type 'ros.ament_cmake' and name 'ur'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extension 'ignore'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extension 'ignore_ament_install'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extensions ['colcon_pkg']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extension 'colcon_pkg'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extensions ['colcon_meta']
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extension 'colcon_meta'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extensions ['ros']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_bringup) by extension 'ros'
+[0.528s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_bringup' with type 'ros.ament_cmake' and name 'ur_bringup'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extensions ['ignore', 'ignore_ament_install']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extension 'ignore'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extension 'ignore_ament_install'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extensions ['colcon_pkg']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extension 'colcon_pkg'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extensions ['colcon_meta']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extension 'colcon_meta'
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extensions ['ros']
+[0.528s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_calibration) by extension 'ros'
+[0.530s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_calibration' with type 'ros.ament_cmake' and name 'ur_calibration'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extension 'ignore'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extension 'ignore_ament_install'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extensions ['colcon_pkg']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extension 'colcon_pkg'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extensions ['colcon_meta']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extension 'colcon_meta'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extensions ['ros']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_controllers) by extension 'ros'
+[0.532s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_controllers' with type 'ros.ament_cmake' and name 'ur_controllers'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extension 'ignore'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extension 'ignore_ament_install'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extensions ['colcon_pkg']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extension 'colcon_pkg'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extensions ['colcon_meta']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extension 'colcon_meta'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extensions ['ros']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs) by extension 'ros'
+[0.534s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs' with type 'ros.ament_cmake' and name 'ur_dashboard_msgs'
+[0.534s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extension 'ignore'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extension 'ignore_ament_install'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extensions ['colcon_pkg']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extension 'colcon_pkg'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extensions ['colcon_meta']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extension 'colcon_meta'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extensions ['ros']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_moveit_config) by extension 'ros'
+[0.537s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_moveit_config' with type 'ros.ament_cmake' and name 'ur_moveit_config'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extension 'ignore'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extension 'ignore_ament_install'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extensions ['colcon_pkg']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extension 'colcon_pkg'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extensions ['colcon_meta']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extension 'colcon_meta'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extensions ['ros']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Driver/ur_robot_driver) by extension 'ros'
+[0.540s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Driver/ur_robot_driver' with type 'ros.ament_cmake' and name 'ur_robot_driver'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'ignore'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'ignore_ament_install'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['colcon_pkg']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'colcon_pkg'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['colcon_meta']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'colcon_meta'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['ros']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'ros'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['cmake', 'python']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'cmake'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'python'
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extensions ['python_setup_py']
+[0.541s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation) by extension 'python_setup_py'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extension 'ignore'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extension 'ignore_ament_install'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extensions ['colcon_pkg']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extension 'colcon_pkg'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extensions ['colcon_meta']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extension 'colcon_meta'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extensions ['ros']
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo) by extension 'ros'
+[0.570s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo' with type 'ros.ament_cmake' and name 'ur_simulation_gazebo'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extensions ['ignore', 'ignore_ament_install']
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extension 'ignore'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extension 'ignore_ament_install'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extensions ['colcon_pkg']
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extension 'colcon_pkg'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extensions ['colcon_meta']
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extension 'colcon_meta'
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extensions ['ros']
+[0.571s] Level 1:colcon.colcon_core.package_identification:_identify(src/ur_custom_ik) by extension 'ros'
+[0.572s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ur_custom_ik' with type 'ros.ament_cmake' and name 'ur_custom_ik'
+[0.572s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.572s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.572s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.572s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.572s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.602s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.603s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.607s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 10 installed packages in /home/jun/ros2_ws/install
+[0.609s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 355 installed packages in /opt/ros/humble
+[0.611s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_target' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_clean_cache' from command line to 'False'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_clean_first' from command line to 'False'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'cmake_force_configure' from command line to 'False'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'ament_cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'catkin_cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_custom_ik' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.670s] DEBUG:colcon.colcon_core.verb:Building package 'ur_custom_ik' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_custom_ik', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_custom_ik', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/ur_custom_ik', 'symlink_install': True, 'test_result_base': None}
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_args' from command line to 'None'
+[0.670s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_target' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_dashboard_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.671s] DEBUG:colcon.colcon_core.verb:Building package 'ur_dashboard_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_dashboard_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_dashboard_msgs', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.671s] DEBUG:colcon.colcon_core.verb:Building package 'ur_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_description', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Description', 'symlink_install': True, 'test_result_base': None}
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_target' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_clean_cache' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_clean_first' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'cmake_force_configure' from command line to 'False'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'ament_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'catkin_cmake_args' from command line to 'None'
+[0.671s] Level 5:colcon.colcon_core.verb:set package 'ur_controllers' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.671s] DEBUG:colcon.colcon_core.verb:Building package 'ur_controllers' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_controllers', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_controllers', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_controllers', 'symlink_install': True, 'test_result_base': None}
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.672s] DEBUG:colcon.colcon_core.verb:Building package 'ur_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_moveit_config', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_moveit_config', 'symlink_install': True, 'test_result_base': None}
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_target' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.672s] DEBUG:colcon.colcon_core.verb:Building package 'ur_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_bringup', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_bringup', 'symlink_install': True, 'test_result_base': None}
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_args' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_target' from command line to 'None'
+[0.672s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_robot_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.673s] DEBUG:colcon.colcon_core.verb:Building package 'ur_robot_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_robot_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_robot_driver', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_robot_driver', 'symlink_install': True, 'test_result_base': None}
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_simulation_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.673s] DEBUG:colcon.colcon_core.verb:Building package 'ur_simulation_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_simulation_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_simulation_gazebo', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo', 'symlink_install': True, 'test_result_base': None}
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_target' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_clean_cache' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_clean_first' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'cmake_force_configure' from command line to 'False'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'ament_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'catkin_cmake_args' from command line to 'None'
+[0.673s] Level 5:colcon.colcon_core.verb:set package 'ur_calibration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.673s] DEBUG:colcon.colcon_core.verb:Building package 'ur_calibration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur_calibration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur_calibration', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_calibration', 'symlink_install': True, 'test_result_base': None}
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_target' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_clean_cache' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_clean_first' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'cmake_force_configure' from command line to 'False'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'ament_cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'catkin_cmake_args' from command line to 'None'
+[0.674s] Level 5:colcon.colcon_core.verb:set package 'ur' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.674s] DEBUG:colcon.colcon_core.verb:Building package 'ur' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jun/ros2_ws/build/ur', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jun/ros2_ws/install/ur', 'merge_install': False, 'path': '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur', 'symlink_install': True, 'test_result_base': None}
+[0.674s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.675s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.676s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs' with build type 'ament_cmake'
+[0.676s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_dashboard_msgs'
+[0.683s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.683s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.683s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.688s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Description' with build type 'ament_cmake'
+[0.688s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Description'
+[0.688s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.688s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.693s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/ur_custom_ik' with build type 'ament_cmake'
+[0.693s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/ur_custom_ik'
+[0.693s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.693s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.704s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_dashboard_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_dashboard_msgs -- -j16 -l16
+[0.720s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_description -- -j16 -l16
+[0.725s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16
+[0.798s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_description -- -j16 -l16
+[0.814s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_description
+[0.946s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16
+[0.951s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_custom_ik
+[0.970s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[0.971s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_description
+[0.981s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description' for CMake module files
+[0.981s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description' for CMake config files
+[0.982s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[0.982s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[0.983s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[0.984s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[0.985s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/bin'
+[0.986s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[0.986s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/lib/python3.10/site-packages'
+[0.986s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/bin'
+[0.986s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.ps1'
+[0.988s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.dsv'
+[0.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.sh'
+[0.990s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.bash'
+[0.991s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.zsh'
+[0.993s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[0.993s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_description)
+[0.994s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description' for CMake module files
+[0.994s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description' for CMake config files
+[0.994s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_description', 'cmake_prefix_path')
+[0.994s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.ps1'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.dsv'
+[0.995s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_description/share/ur_description/hook/cmake_prefix_path.sh'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/bin'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/lib/pkgconfig/ur_description.pc'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/lib/python3.10/site-packages'
+[0.996s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_description/bin'
+[0.996s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.ps1'
+[0.997s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.dsv'
+[0.997s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.sh'
+[0.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.bash'
+[0.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_description/share/ur_description/package.zsh'
+[0.998s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_description/share/colcon-core/packages/ur_description)
+[0.999s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_moveit_config' with build type 'ament_cmake'
+[0.999s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_moveit_config'
+[0.999s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.999s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.006s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_custom_ik)
+[1.007s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik' for CMake module files
+[1.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_custom_ik
+[1.008s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik' for CMake config files
+[1.009s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_custom_ik', 'cmake_prefix_path')
+[1.009s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.ps1'
+[1.010s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.dsv'
+[1.010s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.sh'
+[1.011s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib'
+[1.011s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/bin'
+[1.011s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib/pkgconfig/ur_custom_ik.pc'
+[1.011s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib/python3.10/site-packages'
+[1.012s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/bin'
+[1.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.ps1'
+[1.013s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.dsv'
+[1.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.sh'
+[1.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.bash'
+[1.014s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.zsh'
+[1.014s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_custom_ik/share/colcon-core/packages/ur_custom_ik)
+[1.015s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_custom_ik)
+[1.015s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik' for CMake module files
+[1.016s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik' for CMake config files
+[1.016s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_custom_ik', 'cmake_prefix_path')
+[1.016s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.ps1'
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.dsv'
+[1.017s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/hook/cmake_prefix_path.sh'
+[1.018s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib'
+[1.018s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/bin'
+[1.018s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib/pkgconfig/ur_custom_ik.pc'
+[1.018s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/lib/python3.10/site-packages'
+[1.018s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_custom_ik/bin'
+[1.019s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.ps1'
+[1.019s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.dsv'
+[1.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.sh'
+[1.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.bash'
+[1.020s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_custom_ik/share/ur_custom_ik/package.zsh'
+[1.021s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_custom_ik/share/colcon-core/packages/ur_custom_ik)
+[1.027s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_moveit_config': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_moveit_config -- -j16 -l16
+[1.206s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_dashboard_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_dashboard_msgs -- -j16 -l16
+[1.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_dashboard_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_dashboard_msgs
+[1.436s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_dashboard_msgs)
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs' for CMake module files
+[1.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_dashboard_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_dashboard_msgs
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs' for CMake config files
+[1.440s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_dashboard_msgs', 'cmake_prefix_path')
+[1.441s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.ps1'
+[1.441s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.dsv'
+[1.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.sh'
+[1.443s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib'
+[1.443s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_dashboard_msgs', 'ld_library_path_lib')
+[1.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.ps1'
+[1.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.dsv'
+[1.444s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.sh'
+[1.444s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/bin'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib/pkgconfig/ur_dashboard_msgs.pc'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib/python3.10/site-packages'
+[1.445s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/bin'
+[1.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.ps1'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.dsv'
+[1.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.sh'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.bash'
+[1.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.zsh'
+[1.447s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_dashboard_msgs/share/colcon-core/packages/ur_dashboard_msgs)
+[1.448s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_dashboard_msgs)
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs' for CMake module files
+[1.448s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs' for CMake config files
+[1.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_dashboard_msgs', 'cmake_prefix_path')
+[1.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.ps1'
+[1.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.dsv'
+[1.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/cmake_prefix_path.sh'
+[1.452s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib'
+[1.452s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_dashboard_msgs', 'ld_library_path_lib')
+[1.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.ps1'
+[1.453s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.dsv'
+[1.453s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/hook/ld_library_path_lib.sh'
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/bin'
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib/pkgconfig/ur_dashboard_msgs.pc'
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/lib/python3.10/site-packages'
+[1.454s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_dashboard_msgs/bin'
+[1.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.ps1'
+[1.455s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.dsv'
+[1.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.sh'
+[1.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.bash'
+[1.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_dashboard_msgs/share/ur_dashboard_msgs/package.zsh'
+[1.456s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_dashboard_msgs/share/colcon-core/packages/ur_dashboard_msgs)
+[1.457s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_controllers' with build type 'ament_cmake'
+[1.457s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_controllers'
+[1.457s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.457s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.464s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_moveit_config -- -j16 -l16
+[1.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_moveit_config': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_moveit_config
+[1.477s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_controllers -- -j16 -l16
+[1.624s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_moveit_config)
+[1.625s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config' for CMake module files
+[1.625s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_moveit_config
+[1.626s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config' for CMake config files
+[1.626s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_moveit_config', 'cmake_prefix_path')
+[1.626s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.ps1'
+[1.627s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.dsv'
+[1.627s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.sh'
+[1.628s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/bin'
+[1.628s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/lib/pkgconfig/ur_moveit_config.pc'
+[1.628s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/lib/python3.10/site-packages'
+[1.628s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/bin'
+[1.629s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.ps1'
+[1.629s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.dsv'
+[1.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.sh'
+[1.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.bash'
+[1.630s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.zsh'
+[1.631s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_moveit_config/share/colcon-core/packages/ur_moveit_config)
+[1.632s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_moveit_config)
+[1.632s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config' for CMake module files
+[1.632s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config' for CMake config files
+[1.632s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_moveit_config', 'cmake_prefix_path')
+[1.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.ps1'
+[1.633s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.dsv'
+[1.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/hook/cmake_prefix_path.sh'
+[1.634s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/bin'
+[1.634s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/lib/pkgconfig/ur_moveit_config.pc'
+[1.634s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/lib/python3.10/site-packages'
+[1.634s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_moveit_config/bin'
+[1.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.ps1'
+[1.635s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.dsv'
+[1.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.sh'
+[1.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.bash'
+[1.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.zsh'
+[1.637s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_moveit_config/share/colcon-core/packages/ur_moveit_config)
+[1.746s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_controllers -- -j16 -l16
+[1.750s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_controllers': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_controllers
+[1.800s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_controllers)
+[1.801s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers' for CMake module files
+[1.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_controllers' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/home/jun/ros2_ws/install/ur_controllers/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_controllers
+[1.802s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers' for CMake config files
+[1.802s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_controllers', 'cmake_prefix_path')
+[1.802s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.ps1'
+[1.803s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.dsv'
+[1.803s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.sh'
+[1.804s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib'
+[1.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_controllers', 'ld_library_path_lib')
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.ps1'
+[1.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.dsv'
+[1.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.sh'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/bin'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib/pkgconfig/ur_controllers.pc'
+[1.806s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib/python3.10/site-packages'
+[1.807s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/bin'
+[1.807s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.ps1'
+[1.808s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.dsv'
+[1.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.sh'
+[1.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.bash'
+[1.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.zsh'
+[1.810s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_controllers/share/colcon-core/packages/ur_controllers)
+[1.811s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_controllers)
+[1.811s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers' for CMake module files
+[1.812s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers' for CMake config files
+[1.812s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_controllers', 'cmake_prefix_path')
+[1.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.ps1'
+[1.813s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.dsv'
+[1.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/cmake_prefix_path.sh'
+[1.813s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib'
+[1.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_controllers', 'ld_library_path_lib')
+[1.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.ps1'
+[1.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.dsv'
+[1.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/hook/ld_library_path_lib.sh'
+[1.814s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/bin'
+[1.814s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib/pkgconfig/ur_controllers.pc'
+[1.815s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/lib/python3.10/site-packages'
+[1.815s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_controllers/bin'
+[1.815s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.ps1'
+[1.816s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.dsv'
+[1.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.sh'
+[1.817s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.bash'
+[1.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_controllers/share/ur_controllers/package.zsh'
+[1.818s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_controllers/share/colcon-core/packages/ur_controllers)
+[1.819s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_robot_driver' with build type 'ament_cmake'
+[1.819s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_robot_driver'
+[1.819s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.819s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.825s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_bringup' with build type 'ament_cmake'
+[1.825s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_bringup'
+[1.826s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.826s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.831s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo' with build type 'ament_cmake'
+[1.831s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Gazebo_Simulation/ur_simulation_gazebo'
+[1.832s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.832s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.844s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_robot_driver': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_robot_driver -- -j16 -l16
+[1.849s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_bringup': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_bringup -- -j16 -l16
+[1.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_simulation_gazebo': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_simulation_gazebo -- -j16 -l16
+[1.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_bringup' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_bringup -- -j16 -l16
+[1.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_bringup': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_bringup
+[1.940s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_simulation_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_simulation_gazebo -- -j16 -l16
+[1.946s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_simulation_gazebo': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_simulation_gazebo
+[1.987s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_bringup)
+[1.988s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup' for CMake module files
+[1.988s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_bringup' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_bringup
+[1.989s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup' for CMake config files
+[1.989s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_bringup', 'cmake_prefix_path')
+[1.990s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.ps1'
+[1.990s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.dsv'
+[1.991s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.sh'
+[1.991s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib'
+[1.991s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/bin'
+[1.991s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib/pkgconfig/ur_bringup.pc'
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib/python3.10/site-packages'
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/bin'
+[1.992s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.ps1'
+[1.993s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.dsv'
+[1.993s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.sh'
+[1.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.bash'
+[1.994s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.zsh'
+[1.994s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_bringup/share/colcon-core/packages/ur_bringup)
+[1.995s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_bringup)
+[1.995s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup' for CMake module files
+[1.996s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup' for CMake config files
+[1.996s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_bringup', 'cmake_prefix_path')
+[1.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.ps1'
+[1.996s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.dsv'
+[1.997s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/hook/cmake_prefix_path.sh'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/bin'
+[1.997s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib/pkgconfig/ur_bringup.pc'
+[1.998s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/lib/python3.10/site-packages'
+[1.998s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_bringup/bin'
+[1.998s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.ps1'
+[1.999s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.dsv'
+[1.999s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.sh'
+[2.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.bash'
+[2.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_bringup/share/ur_bringup/package.zsh'
+[2.001s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_bringup/share/colcon-core/packages/ur_bringup)
+[2.002s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_simulation_gazebo)
+[2.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_simulation_gazebo' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_simulation_gazebo
+[2.003s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo' for CMake module files
+[2.005s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo' for CMake config files
+[2.005s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_simulation_gazebo', 'cmake_prefix_path')
+[2.005s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.ps1'
+[2.006s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.dsv'
+[2.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.sh'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/bin'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/lib/pkgconfig/ur_simulation_gazebo.pc'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/lib/python3.10/site-packages'
+[2.009s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/bin'
+[2.009s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.ps1'
+[2.010s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.dsv'
+[2.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.sh'
+[2.010s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.bash'
+[2.011s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.zsh'
+[2.011s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_simulation_gazebo/share/colcon-core/packages/ur_simulation_gazebo)
+[2.012s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_simulation_gazebo)
+[2.012s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo' for CMake module files
+[2.012s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo' for CMake config files
+[2.012s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_simulation_gazebo', 'cmake_prefix_path')
+[2.012s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.ps1'
+[2.013s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.dsv'
+[2.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/hook/cmake_prefix_path.sh'
+[2.014s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/bin'
+[2.014s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/lib/pkgconfig/ur_simulation_gazebo.pc'
+[2.014s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/lib/python3.10/site-packages'
+[2.014s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_simulation_gazebo/bin'
+[2.015s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.ps1'
+[2.015s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.dsv'
+[2.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.sh'
+[2.016s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.bash'
+[2.017s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_simulation_gazebo/share/ur_simulation_gazebo/package.zsh'
+[2.017s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_simulation_gazebo/share/colcon-core/packages/ur_simulation_gazebo)
+[2.285s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_robot_driver' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_robot_driver -- -j16 -l16
+[2.289s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_robot_driver': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_robot_driver
+[2.387s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_robot_driver)
+[2.388s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver' for CMake module files
+[2.389s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_robot_driver' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble LD_LIBRARY_PATH=/home/jun/ros2_ws/install/ur_controllers/lib:/home/jun/ros2_ws/install/ur_dashboard_msgs/lib:/home/jun/ros2_ws/install/ur_robot_driver/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_robot_driver
+[2.390s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver' for CMake config files
+[2.390s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'cmake_prefix_path')
+[2.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.ps1'
+[2.391s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.dsv'
+[2.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.sh'
+[2.392s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib'
+[2.392s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'ld_library_path_lib')
+[2.392s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.ps1'
+[2.393s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.dsv'
+[2.393s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.sh'
+[2.393s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/bin'
+[2.393s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'path')
+[2.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.ps1'
+[2.394s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.dsv'
+[2.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.sh'
+[2.395s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib/pkgconfig/ur_robot_driver.pc'
+[2.395s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib/python3.10/site-packages'
+[2.395s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/bin'
+[2.395s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'pythonscriptspath')
+[2.395s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.ps1'
+[2.396s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.dsv'
+[2.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.sh'
+[2.397s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.ps1'
+[2.397s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.dsv'
+[2.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.sh'
+[2.398s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.bash'
+[2.399s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.zsh'
+[2.399s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_robot_driver/share/colcon-core/packages/ur_robot_driver)
+[2.400s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_robot_driver)
+[2.401s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver' for CMake module files
+[2.401s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver' for CMake config files
+[2.402s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'cmake_prefix_path')
+[2.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.ps1'
+[2.402s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.dsv'
+[2.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/cmake_prefix_path.sh'
+[2.403s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib'
+[2.403s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'ld_library_path_lib')
+[2.403s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.ps1'
+[2.404s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.dsv'
+[2.404s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/ld_library_path_lib.sh'
+[2.404s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/bin'
+[2.404s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'path')
+[2.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.ps1'
+[2.405s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.dsv'
+[2.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/path.sh'
+[2.406s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib/pkgconfig/ur_robot_driver.pc'
+[2.406s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/lib/python3.10/site-packages'
+[2.407s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_robot_driver/bin'
+[2.407s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_robot_driver', 'pythonscriptspath')
+[2.407s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.ps1'
+[2.407s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.dsv'
+[2.408s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/hook/pythonscriptspath.sh'
+[2.408s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.ps1'
+[2.409s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.dsv'
+[2.409s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.sh'
+[2.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.bash'
+[2.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_robot_driver/share/ur_robot_driver/package.zsh'
+[2.410s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_robot_driver/share/colcon-core/packages/ur_robot_driver)
+[2.411s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_calibration' with build type 'ament_cmake'
+[2.411s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur_calibration'
+[2.411s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.411s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_calibration': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[2.574s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[2.578s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur_calibration': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration
+[2.607s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_calibration)
+[2.607s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration' for CMake module files
+[2.607s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration
+[2.608s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration' for CMake config files
+[2.608s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_calibration', 'cmake_prefix_path')
+[2.608s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.ps1'
+[2.609s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.dsv'
+[2.609s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.sh'
+[2.610s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib'
+[2.610s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/bin'
+[2.610s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib/pkgconfig/ur_calibration.pc'
+[2.610s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib/python3.10/site-packages'
+[2.610s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/bin'
+[2.611s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.ps1'
+[2.611s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.dsv'
+[2.611s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.sh'
+[2.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.bash'
+[2.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.zsh'
+[2.612s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_calibration/share/colcon-core/packages/ur_calibration)
+[2.613s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur_calibration)
+[2.613s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration' for CMake module files
+[2.613s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration' for CMake config files
+[2.613s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur_calibration', 'cmake_prefix_path')
+[2.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.ps1'
+[2.614s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.dsv'
+[2.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/hook/cmake_prefix_path.sh'
+[2.615s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib'
+[2.615s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/bin'
+[2.615s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib/pkgconfig/ur_calibration.pc'
+[2.615s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/lib/python3.10/site-packages'
+[2.615s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur_calibration/bin'
+[2.615s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.ps1'
+[2.616s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.dsv'
+[2.616s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.sh'
+[2.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.bash'
+[2.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.zsh'
+[2.618s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur_calibration/share/colcon-core/packages/ur_calibration)
+[2.618s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur' with build type 'ament_cmake'
+[2.618s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jun/ros2_ws/src/Universal_Robots_ROS2_Driver/ur'
+[2.618s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.618s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.643s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur -- -j16 -l16
+[2.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur -- -j16 -l16
+[2.695s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jun/ros2_ws/build/ur': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur
+[2.721s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur)
+[2.722s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur' for CMake module files
+[2.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jun/ros2_ws/build/ur' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur
+[2.724s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur' for CMake config files
+[2.724s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur', 'cmake_prefix_path')
+[2.724s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.ps1'
+[2.725s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.dsv'
+[2.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.sh'
+[2.726s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/bin'
+[2.726s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/lib/pkgconfig/ur.pc'
+[2.726s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/lib/python3.10/site-packages'
+[2.726s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/bin'
+[2.726s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.ps1'
+[2.727s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur/share/ur/package.dsv'
+[2.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.sh'
+[2.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.bash'
+[2.728s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.zsh'
+[2.728s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur/share/colcon-core/packages/ur)
+[2.728s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ur)
+[2.729s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur' for CMake module files
+[2.729s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur' for CMake config files
+[2.729s] Level 1:colcon.colcon_core.shell:create_environment_hook('ur', 'cmake_prefix_path')
+[2.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.ps1'
+[2.730s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.dsv'
+[2.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jun/ros2_ws/install/ur/share/ur/hook/cmake_prefix_path.sh'
+[2.730s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/bin'
+[2.730s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/lib/pkgconfig/ur.pc'
+[2.731s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/lib/python3.10/site-packages'
+[2.731s] Level 1:colcon.colcon_core.environment:checking '/home/jun/ros2_ws/install/ur/bin'
+[2.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.ps1'
+[2.731s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jun/ros2_ws/install/ur/share/ur/package.dsv'
+[2.732s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.sh'
+[2.732s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.bash'
+[2.732s] INFO:colcon.colcon_core.shell:Creating package script '/home/jun/ros2_ws/install/ur/share/ur/package.zsh'
+[2.733s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jun/ros2_ws/install/ur/share/colcon-core/packages/ur)
+[2.733s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.734s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.734s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.734s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.742s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.742s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.742s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.759s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.760s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jun/ros2_ws/install/local_setup.ps1'
+[2.762s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jun/ros2_ws/install/_local_setup_util_ps1.py'
+[2.764s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jun/ros2_ws/install/setup.ps1'
+[2.766s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jun/ros2_ws/install/local_setup.sh'
+[2.767s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jun/ros2_ws/install/_local_setup_util_sh.py'
+[2.767s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jun/ros2_ws/install/setup.sh'
+[2.769s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jun/ros2_ws/install/local_setup.bash'
+[2.771s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jun/ros2_ws/install/setup.bash'
+[2.773s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jun/ros2_ws/install/local_setup.zsh'
+[2.774s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jun/ros2_ws/install/setup.zsh'

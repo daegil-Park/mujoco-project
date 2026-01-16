@@ -1,0 +1,32 @@
+[0.024s] Invoking command in '/home/jun/ros2_ws/build/ur_calibration': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[0.103s] [ 16%] Built target gmock_main
+[0.105s] [ 41%] Built target gmock
+[0.110s] [ 66%] Built target calibration
+[0.146s] [ 83%] Built target calibration_test
+[0.147s] [100%] Built target calibration_correction
+[0.162s] Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_calibration -- -j16 -l16
+[0.165s] Invoking command in '/home/jun/ros2_ws/build/ur_calibration': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration
+[0.172s] -- Install configuration: "RelWithDebInfo"
+[0.173s] -- Execute custom install script
+[0.174s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/lib/ur_calibration/calibration_correction
+[0.175s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/include/ur_calibration/calibration.hpp
+[0.175s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/include/ur_calibration/calibration_consumer.hpp
+[0.176s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/launch/calibration_correction.launch.py
+[0.176s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/package_run_dependencies/ur_calibration
+[0.177s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/parent_prefix_path/ur_calibration
+[0.177s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/ament_prefix_path.sh
+[0.177s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/ament_prefix_path.dsv
+[0.177s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/path.sh
+[0.177s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/environment/path.dsv
+[0.178s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.bash
+[0.178s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.sh
+[0.178s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.zsh
+[0.179s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/local_setup.dsv
+[0.179s] -- Symlinking: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.dsv
+[0.189s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ament_index/resource_index/packages/ur_calibration
+[0.190s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.190s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.190s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ur_calibrationConfig.cmake
+[0.191s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/cmake/ur_calibrationConfig-version.cmake
+[0.191s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_calibration/share/ur_calibration/package.xml
+[0.195s] Invoked command in '/home/jun/ros2_ws/build/ur_calibration' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_dashboard_msgs:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_custom_ik:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_calibration

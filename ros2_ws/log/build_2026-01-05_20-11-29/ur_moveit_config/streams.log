@@ -1,0 +1,48 @@
+[0.012s] Invoking command in '/home/jun/ros2_ws/build/ur_moveit_config': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_moveit_config -- -j16 -l16
+[0.083s] Built target ament_cmake_python_symlink_ur_moveit_config
+[0.308s] running egg_info
+[0.310s] writing ur_moveit_config.egg-info/PKG-INFO
+[0.310s] writing dependency_links to ur_moveit_config.egg-info/dependency_links.txt
+[0.310s] writing top-level names to ur_moveit_config.egg-info/top_level.txt
+[0.312s] reading manifest file 'ur_moveit_config.egg-info/SOURCES.txt'
+[0.312s] writing manifest file 'ur_moveit_config.egg-info/SOURCES.txt'
+[0.399s] Built target ament_cmake_python_build_ur_moveit_config_egg
+[0.417s] Invoked command in '/home/jun/ros2_ws/build/ur_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_moveit_config -- -j16 -l16
+[0.419s] Invoking command in '/home/jun/ros2_ws/build/ur_moveit_config': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_moveit_config
+[0.430s] -- Install configuration: ""
+[0.430s] -- Execute custom install script
+[0.430s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/config/controllers.yaml
+[0.430s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/config/joint_limits.yaml
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/config/kinematics.yaml
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/config/ompl_planning.yaml
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/config/ur_servo.yaml
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/launch/ur_moveit.launch.py
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/rviz/view_robot.rviz
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/srdf/ur.srdf.xacro
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/srdf/ur_macro.srdf.xacro
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/pythonpath.sh
+[0.431s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/pythonpath.dsv
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.11.0-py3.10.egg-info/PKG-INFO
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.11.0-py3.10.egg-info/SOURCES.txt
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.11.0-py3.10.egg-info/dependency_links.txt
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config-2.11.0-py3.10.egg-info/top_level.txt
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/__init__.py
+[0.432s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config/launch_common.py
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/launch_common.py
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ament_index/resource_index/package_run_dependencies/ur_moveit_config
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ament_index/resource_index/parent_prefix_path/ur_moveit_config
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/ament_prefix_path.sh
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/ament_prefix_path.dsv
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/path.sh
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/environment/path.dsv
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/local_setup.bash
+[0.433s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/local_setup.sh
+[0.434s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/local_setup.zsh
+[0.434s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/local_setup.dsv
+[0.434s] -- Symlinking: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.dsv
+[0.446s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ament_index/resource_index/packages/ur_moveit_config
+[0.447s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/cmake/ur_moveit_configConfig.cmake
+[0.447s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/cmake/ur_moveit_configConfig-version.cmake
+[0.447s] -- Up-to-date symlink: /home/jun/ros2_ws/install/ur_moveit_config/share/ur_moveit_config/package.xml
+[0.515s] Listing '/home/jun/ros2_ws/install/ur_moveit_config/local/lib/python3.10/dist-packages/ur_moveit_config'...
+[0.564s] Invoked command in '/home/jun/ros2_ws/build/ur_moveit_config' returned '0': CMAKE_PREFIX_PATH=/home/jun/ros2_ws/install/ur_description:/home/jun/ros2_ws/install/ur_simulation_gazebo:/home/jun/ros2_ws/install/ur:/home/jun/ros2_ws/install/ur_calibration:/home/jun/ros2_ws/install/ur_robot_driver:/home/jun/ros2_ws/install/ur_moveit_config:/home/jun/ros2_ws/install/ur_bringup:/home/jun/ros2_ws/install/ur_controllers:/home/jun/ros2_ws/install/ur_dashboard_msgs:/opt/ros/humble /usr/bin/cmake --install /home/jun/ros2_ws/build/ur_moveit_config

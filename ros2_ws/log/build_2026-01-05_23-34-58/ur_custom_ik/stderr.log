@@ -1,0 +1,7 @@
+[01m[K/home/jun/ros2_ws/src/ur_custom_ik/src/Kinematics.cpp:14:10:[m[K [01;31m[Kfatal error: [m[KArm_class.h: No such file or directory
+   14 | #include [01;31m[K"Arm_class.h"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/ur_kinematics.dir/build.make:76: CMakeFiles/ur_kinematics.dir/src/Kinematics.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/ur_kinematics.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

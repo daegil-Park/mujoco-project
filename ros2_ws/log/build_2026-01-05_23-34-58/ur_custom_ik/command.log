@@ -1,0 +1,4 @@
+Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/jun/ros2_ws/src/ur_custom_ik -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_custom_ik
+Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/jun/ros2_ws/src/ur_custom_ik -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/jun/ros2_ws/install/ur_custom_ik
+Invoking command in '/home/jun/ros2_ws/build/ur_custom_ik': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16
+Invoked command in '/home/jun/ros2_ws/build/ur_custom_ik' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/jun/ros2_ws/build/ur_custom_ik -- -j16 -l16

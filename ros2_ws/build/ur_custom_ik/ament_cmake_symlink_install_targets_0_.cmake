@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/jun/ros2_ws/build/ur_custom_ik/libur_kinematics.a" "/home/jun/ros2_ws/build/ur_custom_ik/interactive_ik_node" "/home/jun/ros2_ws/build/ur_custom_ik/txt_ik_executor" "TARGETS" "ur_kinematics" "interactive_ik_node" "txt_ik_executor" "DESTINATION" "lib/ur_custom_ik")
